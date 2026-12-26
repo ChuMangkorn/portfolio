@@ -1,0 +1,1722 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mangkorn Chulaprungrueang, Software Engineer in Bangkok</title>
+<meta name="description" content="I built a team of four AI agents to help me turn client requests into tested software. Work, how it was made, and my CV.">
+<link rel="canonical" href="https://portfolio-omega-livid-27.vercel.app/"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="apple-icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Mangkorn Chulaprungrueang, Software Engineer in Bangkok"><meta property="og:description" content="I built a team of four AI agents to help me turn client requests into tested software. Work, how it was made, and my CV."><meta property="og:url" content="https://portfolio-omega-livid-27.vercel.app/">
+<meta property="og:image" content="https://portfolio-omega-livid-27.vercel.app/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="I design how AI teams work. A large mechanical letter M in blue and silver."><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mangkorn Chulaprungrueang", "url": "https://portfolio-omega-livid-27.vercel.app/", "jobTitle": "Engineer (Japanese Speaking)", "worksFor": {"@type": "Organization", "name": "PIATEC (Thailand) Co., Ltd."}, "address": {"@type": "PostalAddress", "addressLocality": "Bangkok", "addressCountry": "TH"}, "knowsLanguage": ["th", "en", "ja"], "sameAs": ["https://github.com/ChuMangkorn", "https://linkedin.com/in/chulaprungrueang-mangkorn"]}</script><style>*{box-sizing:border-box}html{background:#080b0e;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;scrollbar-width:none}::-webkit-scrollbar{width:0;height:0}
+:root{--edge:5.3vw;--bottom:max(3svh,env(safe-area-inset-bottom));--ink:#0b1019;--pale:#eff1f3}
+body,h1,h2,h3,p,figure{margin:0}button,a{padding:0;display:inline-flex;align-items:center;justify-content:center;gap:.38em;font:inherit;letter-spacing:-.025em;background:none;border:0;color:inherit;text-decoration:none;cursor:pointer;min-height:44px;touch-action:manipulation}
+button,a{font-size:clamp(15px,1.15vw,23px);font-weight:550}
+button:focus-visible,a:focus-visible{outline:3px solid #f09544;outline-offset:5px}
+[hidden]{display:none!important}
+main{height:calc(100svh + 3155svh)}
+section{position:sticky;top:0;isolation:isolate;height:100svh;overflow:hidden;background:#05080e;color:white}
+section.day{color:var(--ink);background:#eef0f2}
+canvas,#studio,#studio div,#shade,#spark,#veil,#works{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#studio,#spark,#veil{opacity:0}
+#studio{background:#04070c;overflow:hidden}
+#studio #wash{background:var(--bg);opacity:.9}
+#studio #sky{background:radial-gradient(ellipse 60% 92% at 50% 60%,var(--tint),transparent 85%);opacity:.36}
+#studio.bright #floor{opacity:.23} #studio.bright #shadow{filter:blur(4px);height:9%;top:80%} 
+ #studio #floor{background:linear-gradient(transparent 59%,#0c142119 69%,#01020980 100%)}
+#studio #pool{top:71%;height:29%;background:radial-gradient(ellipse 46% 53% at 50% 50%,var(--tint),transparent);opacity:.27}
+#studio #shadow{top:79%;height:13%;background:radial-gradient(ellipse 24% 32% at 50% 50%,#000c,transparent 100%)}
+#spark{background:radial-gradient(ellipse at 50% 50%,#fffdf8 0,#f9dfc4 38%,#ff9c59 80%,#ff7844);mix-blend-mode:screen}
+#shade{background:linear-gradient(0deg,#000b,transparent 48%),linear-gradient(180deg,#0009,transparent 17%)}
+#veil{background:linear-gradient(90deg,#02060bf5,#02060bb8 29%,transparent 75%),linear-gradient(0deg,#03061088,transparent 58%)}
+#poster{position:absolute;max-width:min(52vw,84svh);max-height:81svh;pointer-events:none}
+#poster.f11{mask-image:radial-gradient(ellipse,#000 40%,transparent 75%);max-width:74vw}
+header,#rail,#endNav{position:absolute;left:var(--edge);right:var(--edge);display:flex;align-items:center;justify-content:space-between;z-index:4;pointer-events:none}
+header{top:max(2.6svh,env(safe-area-inset-top))}
+header nav{display:flex;align-items:center;gap:clamp(22px,3vw,78px)}
+header button,header a,#rail button,#endNav>*{pointer-events:auto}
+#home{font-size:clamp(20px,1.7vw,42px);font-weight:690;letter-spacing:-.062em;gap:.37em}
+#home svg{height:1.04em;width:auto}
+header a span{font-size:1.14em}
+#intro,.caption,#chapter{position:absolute;left:var(--edge);width:44%;pointer-events:none}
+#intro,.caption{top:49.5%;transform:translateY(-50%)}
+#intro{width:46%}
+.kicker,#titlecard em{display:flex;gap:.95em;align-items:center;font-size:clamp(12px,.98vw,22px);font-style:normal;line-height:1.4;font-weight:550;letter-spacing:.005em;margin-bottom:clamp(14px,1.6vw,44px)}
+.kicker span{height:1px;width:2.15em;background:currentColor;opacity:.53}
+#intro .kicker{color:#224c82}
+h1,h2,#titlecard strong{font-size:min(6.04vw,12.2svh);letter-spacing:-.068em;font-weight:650;line-height:.985;text-wrap:balance}
+h1 span{display:block;white-space:nowrap}
+h1 span:last-child{background:linear-gradient(106deg,#0c182e 5%,#104890 78%);background-clip:text;color:transparent}
+.lead,.caption .copy,#chapter .line{font-size:clamp(16px,min(1.55vw,3svh),34px);line-height:1.43;letter-spacing:-.025em;margin-top:min(2vw,3.6svh);max-width:33ch}
+#intro .lead{color:#394553;max-width:35ch;text-wrap:balance}
+#home,#work,#about,header a,#next,#browse{position:relative}
+section:not(.day) header{color:#fff;text-shadow:0 1px 8px #0009}
+section:not(.day) #home svg{filter:drop-shadow(0 1px 3px #080b1080)}
+@media (forced-colors:active){h1 span:last-child{color:CanvasText}}
+#down{position:absolute;bottom:var(--bottom);left:var(--edge);font-size:clamp(14px,1.08vw,22px);gap:1em}
+#down i{font:normal 1.24em Arial;border:1px solid #0e244944;display:grid;place-items:center;height:2.4em;aspect-ratio:1;border-radius:50%}
+#chapter{bottom:9%;color:white;opacity:0;text-shadow:0 1px 22px #06101b80;width:78%}
+#chapter .kicker{margin-bottom:1em;color:#ffcb9e}
+#chapter h2{font-size:min(5.6vw,11svh);letter-spacing:-.06em}
+#chapter .line{margin-top:.75em;max-width:40ch}
+#titlecard{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;opacity:0;pointer-events:none;color:white}
+#titlecard strong{font-size:min(9vw,18svh);line-height:1.1}#titlecard em{font-variant-numeric:tabular-nums}
+#works{z-index:2}
+.caption{opacity:0;width:41%;color:white}
+.caption.right{left:55%;width:40%}
+.caption .kicker{color:var(--accent)}
+.caption h2{font-size:min(5.45vw,10.6svh);letter-spacing:-.072em;line-height:1.02}
+.caption .copy{color:#ffffffe0;max-width:31ch}
+.caption .detail{margin-top:clamp(16px,3.8svh,58px);padding:0 1.45em;min-height:3.25em;border-radius:4em;background:#f9fafc;color:#121820;pointer-events:auto;gap:.8em;font-weight:550}
+.detail span{font-size:1.25em}
+.caption.light{color:var(--ink)}
+.caption.light .kicker{color:#18477d}
+.caption.light .copy{color:#222d3e}
+.caption.light .detail{color:#fff;background:#0a1421}
+.caption.team{top:auto;bottom:14svh;transform:none;width:58%}
+.caption.team h2{font-size:4.9vw}
+.caption.team .copy{max-width:39ch}
+.caption.bio .copy{max-width:35ch}
+.caption.finish a{pointer-events:auto;margin-top:2em;gap:1em;border-bottom:1px solid;font-size:clamp(18px,1.7vw,38px);font-weight:500}
+#rail,#endNav{bottom:var(--bottom)}
+#rail button,#endNav>*{gap:.8em;font-size:clamp(14px,1.03vw,21px)}
+#progress{position:absolute;bottom:0;height:2px;width:100%;background:currentColor;opacity:.55;transform-origin:left}
+#error{position:absolute;top:12%;background:#0a1727;padding:10px;color:white}
+dialog{position:fixed;margin:0;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;border:0;background:#090d14;color:white;padding:0;overflow:auto;overscroll-behavior:contain}
+body:has(dialog[open]){overflow:hidden}
+#cab{background:#16121a center/cover;overflow:hidden}#cab iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+#late{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;padding:.9em 1.3em;border-radius:3em;background:#16121ae6;color:#fff3e2;text-align:center}#late[hidden]{display:none}#cab:focus{outline:none}#cab{background-color:#0d0b0b;background-repeat:no-repeat}#leave{position:absolute;z-index:2;top:max(18px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));height:44px;border-radius:3em;padding:0 1.25em;background:#16121ab3;color:#fff3e2}
+.ridebg{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:#0b090d}
+.ridebg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.ridebg.shop video{object-position:58% 50%}
+@media(min-aspect-ratio:49/50){.caption.ride h2{max-width:5.4em}}
+.ridebg:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0a080cf2 6%,#0a080cbf 30%,#0a080c40 47%,transparent 60%),linear-gradient(0deg,#0a080cb0,transparent 26%),linear-gradient(180deg,#0a080ca0,transparent 17%)}
+.pair{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.7em}.pair .plain{pointer-events:auto;margin-top:clamp(16px,3.8svh,58px);min-height:3.25em;border-bottom:1px solid #ffffff80}
+#bar{display:flex;justify-content:flex-end;position:sticky;top:0;z-index:4;height:0}
+#bar:before{content:'';position:absolute;z-index:-1;inset:0 0 auto;height:calc(58px + 5svh);background:linear-gradient(#090d14 20%,#090d14eb 48%,transparent);pointer-events:none}
+#close{flex-shrink:0}
+#close{margin:2svh var(--edge);border-radius:3em;padding:0 1.25em;background:#f4f6f9;color:#111923}
+article{margin:0 auto;width:min(88%,1320px);padding:12svh 0}
+article h2{font-size:clamp(42px,5vw,90px);letter-spacing:-.065em;margin-bottom:6svh}
+article .indexRow{display:grid;width:100%;grid-template-columns:3em 1fr auto auto;align-items:center;text-align:left;min-height:76px;border-top:1px solid #ffffff2b;gap:2em}
+.indexRow b{font-weight:550;font-size:clamp(20px,2.15vw,40px);letter-spacing:-.054em}
+.indexRow span{color:#a5b5c7}
+.casebody{display:grid;grid-template-columns:45% 46%;gap:9%;align-items:start;overflow-wrap:anywhere}
+.casebody figure{position:sticky;top:18svh;height:64svh;display:grid;align-items:center;background:radial-gradient(ellipse,var(--cast),transparent 70%)}
+.casebody img{width:100%;max-height:60svh;object-fit:contain}
+.casebody h3{font-size:clamp(22px,2vw,32px);font-weight:550;letter-spacing:-.05em;margin:1.6em 0 .5em}
+.casebody p{line-height:1.6;font-size:clamp(17px,1.35vw,23px);color:#d1d9e5;letter-spacing:-.015em;margin:.9em 0}
+.casebody button{margin-top:2em;border-bottom:1px solid #fff}
+@media(hover:hover){header button:hover,header a:hover,#rail button:hover,#endNav>*:hover{text-decoration:underline;text-underline-offset:5px}.detail:hover{background:#c4e0ff}.indexRow:hover{color:#9eceff}}
+@media(prefers-reduced-motion:no-preference){
+button,a{transition:scale 150ms ease-out,background-color 150ms ease-out}
+button:enabled:active,a:active{scale:.96}
+#intro>*,h1 span{animation:reveal .68s cubic-bezier(.14,.77,.18,1) both}
+#intro h1{animation:none}h1 span{animation-delay:.1s}h1 span+span{animation-delay:.2s}#intro .lead{animation-delay:.3s}
+dialog[open]{animation:arrive .38s ease-out}
+canvas#movie{animation:logo .9s ease-out both}
+@keyframes logo{from{opacity:0}to{opacity:1}}
+@keyframes reveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes arrive{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+}
+@media(max-aspect-ratio: 49/50){
+ #intro,.caption,.caption.right{width:89.4%;left:var(--edge)}
+ #intro{top:13.4%;transform:none}
+ h1{font-size:min(12.15vw,7.2svh)}
+ .kicker{font-size:clamp(11px,2.95vw,19px);margin-bottom:1.55svh}
+ #intro .lead,.caption .copy,#chapter .line{font-size:clamp(14px,min(4.22vw,2.1svh),25px);line-height:1.38;margin-top:1.7svh;max-width:39ch}
+ #down{left:50%;transform:translateX(-50%);white-space:nowrap;bottom:1.5svh}
+ #down i{width:2em;height:2em}
+ .caption,.caption.right{top:52%;transform:none}
+ .caption h2,.caption.team h2{font-size:min(10.6vw,6.6svh)}
+ .caption .detail,.caption.finish a{margin-top:2.6svh;min-height:44px}
+ .caption.team{top:auto;bottom:12%} #studio.bright #shadow{top:40%}
+ #chapter{bottom:10%;width:89%}
+ #chapter h2{font-size:min(10vw,7svh)}
+ #titlecard strong{font-size:12vw}
+ #veil{background:linear-gradient(0deg,#020711 12%,#030613d9 36%,transparent 75%)}
+ #studio #pool{top:35%;height:21%}
+ #studio #shadow{top:40%;height:11%}
+ #poster{max-width:85vw;max-height:41svh}
+ #rail,#endNav{bottom:max(1.3svh,env(safe-area-inset-bottom))}
+ .casebody{display:block}
+ .ridebg video{height:62%;object-position:50% 50%}
+ .ridebg:after{background:linear-gradient(0deg,#0b090d 40%,#0b090de0 47%,transparent 66%),linear-gradient(180deg,#0a080ca0,transparent 14%)}
+ .pair .plain{margin-top:2.6svh;min-height:44px}
+ article h2{margin-bottom:max(6svh,68px)}
+ .casebody figure{position:sticky;z-index:1;top:54px;height:min(33svh,82vw);background-color:#090d14}
+ .casebody figure:before{position:absolute;content:"";inset:-56px 0 auto;height:56px;background:#090d14}
+ .casebody figure:after{position:absolute;content:"";inset:100% 0 auto;height:24px;background:linear-gradient(#090d14,transparent)}
+ .casebody{padding-bottom:4svh}
+ .casebody>div{margin-top:28px}
+ .casebody img{height:31svh}
+}
+@media(max-width:700px){
+ header{top:max(1svh,env(safe-area-inset-top))}
+ header nav{gap:3.6vw}header button,header a,#rail button,#endNav>*{font-size:clamp(12px,3.55vw,15px)}
+ #home{font-size:clamp(16px,4.8vw,21px)}
+ article .indexRow{gap:.7em;grid-template-columns:2em 1fr auto;min-height:60px}
+ .indexRow .kind{display:none}
+}
+@media(max-height:660px) and (orientation:portrait){#intro .lead,.caption .copy{font-size:14px}.caption .detail,.pair .plain{margin-top:1.4svh}.caption,.caption.right{top:49%}.caption.team{top:auto}.caption.bio .copy{font-size:13px}}
+@media(max-height:550px) and (orientation:landscape){
+ header{top:0}#rail,#endNav,#down{bottom:0}
+ #home{font-size:17px}header button,header a,#rail button,#endNav>*,#down{font-size:12px}
+ h1{font-size:min(6.36vw,12svh)}
+ #intro .lead,.caption .copy,#chapter .line{font-size:clamp(13px,3.3svh,16px);margin-top:.9em}
+ .caption .kicker,#intro .kicker{font-size:11px;margin-bottom:1em}
+ .caption .detail,.caption.finish a,.pair .plain{margin-top:1em;min-height:36px;font-size:13px}
+ .caption.team{bottom:14%}.caption.team h2{font-size:8svh}
+ #chapter{bottom:8%}
+}
+@media(prefers-reduced-motion:reduce){#intro,#chapter,.caption{transition:opacity .15s linear}}
+
+/* The wide shot stays readable when the timeline is at rest. */
+.ensemble #chapter{bottom:4.8svh;width:calc(100% - 2 * var(--edge) - 14vw);display:grid;grid-template-columns:max-content 1fr;align-items:end;column-gap:5.6vw;row-gap:1svh;text-shadow:none}
+.ensemble #chapter .kicker{grid-column:1/-1;margin:0;text-transform:uppercase;font-size:clamp(10px,.85vw,19px);font-weight:550;letter-spacing:.13em;gap:.85em}
+.ensemble #chapter .kicker::before{content:"";width:2.25em;height:1px;background:currentColor}
+.ensemble #chapter h2{font-size:min(6vw,10svh);line-height:1.04}
+.ensemble #chapter .line{margin:0 0 .44em;font-size:clamp(15px,min(1.48vw,2.45svh),32px);max-width:32ch;color:#d4d9e3;text-wrap:balance;line-height:1.35}
+.ensemble #down{left:auto;right:var(--edge);bottom:calc(4.8svh + .22em);font-weight:500;flex-direction:row-reverse;gap:.68em;font-size:clamp(12px,1.05vw,22px)}
+.ensemble #down i{border-color:#ffffff6b}
+@media(max-aspect-ratio: 49/50){
+ .ensemble #chapter{display:block;top:max(54.4svh,calc(35svh + 28.5vw + 2svh));bottom:auto;width:89.4%}
+ .ensemble #chapter h2{font-size:min(13.8vw,7.85svh);margin-top:1.45svh}
+ .ensemble #chapter .kicker{font-size:clamp(10px,2.8vw,17px)}
+ .ensemble #chapter .line{margin:1.65svh 0 0;font-size:clamp(15px,min(4.85vw,2.35svh),26px);max-width:34ch}
+ .ensemble #down{left:var(--edge);right:auto;bottom:max(3.6svh,env(safe-area-inset-bottom));transform:none;flex-direction:row;font-size:clamp(13px,3.7vw,22px)}
+ .ensemble #down i{width:2.35em}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .ensemble #chapter{column-gap:3vw;bottom:3svh}
+ .ensemble #chapter h2{font-size:8.9svh}
+ .ensemble #chapter .line{font-size:min(1.7vw,3.28svh);margin-bottom:0}
+ .ensemble #chapter .kicker{font-size:9px}
+ .ensemble #down{bottom:2svh;font-size:11px}
+}
+@media(max-height:680px) and (orientation:portrait){
+ .ensemble #chapter .line{font-size:14px}
+ .ensemble #down{bottom:1.3svh}
+}
+
+/* Kenshu's beam and the build cross the lower left, so this caption sits right. */
+@media(min-aspect-ratio: 49/50){.aside #chapter{left:54.5%;width:calc(45.5% - var(--edge))}}
+/* The light closes into the centre before the work title. */
+#spark{--iris:200%;background:radial-gradient(ellipse at 50% 50%,#fffdf8 0,#f9dfc4 calc(var(--iris)*.19),#ff9c59 calc(var(--iris)*.4),#ff7844 calc(var(--iris)*.5),#ff784400 var(--iris))}
+@media(max-aspect-ratio: 49/50){.caption.team{width:89.4%}}
+
+@media(max-height:550px){article{padding-top:88px}}
+@media(max-height:550px) and (orientation:landscape){.ridebg:after{background:linear-gradient(90deg,#0a080cf2 6%,#0a080cbf 30%,#0a080c40 47%,transparent 60%),linear-gradient(0deg,#0a080cf0,#0a080cb8 13%,transparent 34%),linear-gradient(180deg,#0a080ca0,transparent 17%)}}
+@media(min-aspect-ratio:49/50) and (max-aspect-ratio:3/2){.ridebg video{object-position:100% 50%}}
+/* Experience: dates in one column, everything else in the other. */
+.jobs,.facts{list-style:none;margin:0;padding:0}
+.jobs>li,.facts>li{display:grid;grid-template-columns:minmax(9em,27%) 1fr;column-gap:3vw;border-top:1px solid #ffffff2b}
+.jobs>li{padding:clamp(22px,3.4svh,44px) 0}.facts>li{padding:.85em 0}
+.jobs span,.facts span{color:#a5b5c7;font-size:clamp(15px,1.15vw,20px);line-height:1.6;letter-spacing:-.01em}
+.jobs h3{font-size:clamp(20px,1.85vw,32px);font-weight:550;letter-spacing:-.045em;line-height:1.25;margin:0}
+.jobs p,.facts p{font-size:clamp(16px,1.25vw,21px);line-height:1.55;color:#d1d9e5;letter-spacing:-.012em;margin:.55em 0 0;max-width:62ch}
+.facts p{margin:0}.jobs b{color:#fff;font-weight:550}
+.part{font-size:clamp(22px,2vw,32px);font-weight:550;letter-spacing:-.05em;margin:2em 0 .8em}
+.take{display:flex;flex-wrap:wrap;align-items:center;gap:1em 2em;margin-top:3em}
+.take .detail{padding:0 1.45em;min-height:3.25em;border-radius:4em;background:#f9fafc;color:#121820;gap:.8em}
+#endNav .links{display:flex;gap:clamp(14px,2.2vw,44px)}.links a{pointer-events:auto;font-size:inherit}
+@media(hover:hover){.take a:not(.detail):hover,.links a:hover{text-decoration:underline;text-underline-offset:5px}}
+@media(max-width:700px){.jobs>li,.facts>li{grid-template-columns:1fr;row-gap:.25em}header nav{gap:3.1vw}}
+@media(max-width:350px){header nav{gap:2.4vw}header nav a,header nav button{font-size:11.5px}header a span{display:none}}
+@media(max-aspect-ratio:49/50){.ridebg.shop video{height:52%;object-position:50% 100%}.ridebg.shop:after{background:linear-gradient(0deg,#0b090d 48%,#0b090dc0 51%,transparent 61%),linear-gradient(180deg,#0a080ca0,transparent 14%)}}
+@media(max-height:550px) and (orientation:landscape){.ridebg.shop video{object-position:58% 92%}}
+.ridebg.shop:before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:max(96px,13svh);background:linear-gradient(#0a080ce6,#0a080c99 45%,transparent)}
+.ridebg.leng video{object-position:100% 50%}
+.ridebg.leng:before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:max(104px,15svh);background:linear-gradient(#0a080cf2,#0a080cc4 55%,transparent)}
+@media(min-aspect-ratio:49/50){.ridebg.leng:after{background:linear-gradient(90deg,#0a080cfa 26%,#0a080ce0 34%,#0a080c70 45%,transparent 58%),linear-gradient(0deg,#0a080cb0,transparent 26%)}}
+@media(min-aspect-ratio:49/50) and (max-aspect-ratio:3/2){.ridebg.leng video{left:30%;width:70%;height:82%}.ridebg.leng:after{background:linear-gradient(90deg,#0a080c 31%,#0a080cc4 37%,transparent 52%),linear-gradient(0deg,#0a080c 18.5%,#0a080c90 26%,transparent 40%)}}
+@media(min-aspect-ratio:49/50) and (max-aspect-ratio:6/5){.ridebg.leng video{left:39%;width:61%;height:62%}.ridebg.leng:after{background:linear-gradient(90deg,#0a080c 39.5%,#0a080c66 44%,transparent 54%),linear-gradient(0deg,#0a080c 38.5%,#0a080c90 45%,transparent 56%)}}
+@media(max-aspect-ratio:49/50){.ridebg.leng video{object-position:50% 10%}}
+</style><main><section class="day" aria-label="Mangkorn’s portfolio">
+<canvas id="movie" aria-hidden="true"></canvas>
+<img id="standIn" alt="" hidden style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#04080e"><div id="shade"></div>
+<div id="studio" aria-hidden="true"><div id="wash"></div><div id="sky"></div><div id="floor"></div><div id="pool"></div><div id="shadow"></div></div>
+<canvas id="lens" hidden aria-hidden="true"></canvas>
+<img id="poster" hidden alt="">
+<div class="ridebg" hidden aria-hidden="true"><video muted loop playsinline preload="auto"></video></div>
+<div class="ridebg shop" hidden aria-hidden="true"><video muted loop playsinline preload="auto"></video></div>
+<div class="ridebg leng" hidden aria-hidden="true"><video muted loop playsinline preload="auto"></video></div>
+<div id="spark"></div>
+<div id="veil"></div>
+<header>
+<button id="home" aria-label="Mangkorn, back to start"><svg viewBox="0 0 33 26" aria-hidden="true"><path fill="currentColor" d="M0 26V0h6.4L16 13v9L6.3 9v17zm17-13L26.6 0H33v26h-6.3V9L17 22z"/></svg>Mangkorn</button>
+<nav aria-label="Main"><button id="work">Work</button><button id="about">About</button><a id="cv" href="assets/mangkorn-chulaprungrueang-cv.pdf" download aria-label="Download CV, PDF">CV</a><a href="mailto:chu.mangkorn@gmail.com">Contact <span>↗</span></a></nav>
+</header>
+<div id="intro"><p class="kicker">Software Engineer<span></span>Bangkok</p><h1><span>I design how</span><span>AI teams work.</span></h1><p class="lead">I built a team of four AI agents to help me turn client requests into tested software.</p></div>
+<button id="down"><i>↓</i> Scroll to explore</button>
+<div id="chapter"><p class="kicker"></p><h2></h2><p class="line"></p></div>
+<div id="titlecard"><em>01 — 14</em><strong>Selected work</strong></div>
+<div id="works"></div>
+<div id="rail" hidden><button id="browse"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M0 1h6v6H0zm9 0h6v6H9zM0 10h6v6H0zm9 0h6v6H9z"/></svg>All work</button><button id="next"></button></div>
+<div id="endNav" hidden><span class="links"><a href="https://linkedin.com/in/chulaprungrueang-mangkorn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/ChuMangkorn" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span><button id="return">Back to start ↑</button></div>
+<div id="progress" aria-hidden="true"></div>
+<p id="error" hidden>Animation unavailable. <button id="access">Explore the projects ↓</button></p>
+</section></main>
+<dialog id="cab" aria-label="Night truck, drivable"><p id="late" role="status" hidden>This is slow to open. You can wait, or close it and try again.</p><button id="leave" aria-label="Close the truck and go back to the work">Close ×</button></dialog>
+<dialog id="sheet" aria-labelledby="dialogTitle"><div id="bar"><button id="close" aria-label="Close">Close ×</button></div><article></article></dialog>
+<script>
+
+const cases=[{"slug":"agent-team","title":"The agent team I designed","cardTitle":"The agent team I designed","summary":"I cut features after the first real run.","period":"Apr 2026 to now","problem":"Reading Japanese client messages with marked-up screenshots was the bottleneck: requests were ambiguous, needed translating, splitting into tasks and checking on return.","did":["In April I designed a pipeline of six agents (intake, analyst, validator, task creator, QA reviewer, delivery) with approval gates, and wrote its spec before building.","The chat plan blocked API access, so phase 1 was copy and paste; the webhook was left for later.","After the first real request I cut the validator gate and automatic clarification and added a manual approval step."],"checked":"The first run, on a real image-replacement request, correctly flagged it as ambiguous.","result":"Phase 1 worked on a live request. The team I run today is a later one, with four roles: since November it has taken 184 jobs and written 343 review reports.","why":"The chat plan blocked API and webhook access, so phase 1 was copy and paste, with a browser extension and a webhook left for later.","split":"I wrote the spec, set where a person approves and cut features after the first run. The agents did the reading, analysis and drafting.","figure":{"value":"184","label":"jobs since November"},"image":{"src":"/render/case-agent-team-1200.webp","srcLarge":"/render/case-agent-team-2400.webp","alt":"A small clay dragon watches three clay helpers pass a job card along; the last one stamps it"},"stack":["Claude Code subagents and skills","Markdown specs","Chatwork","Slack"],"cv":"Designed and run a team of AI agents: 184 jobs and 343 review reports since November 2026."},{"slug":"lost-mobile-conversions","title":"Lost mobile conversions, and a diagnosis reversed","cardTitle":"Lost mobile conversions","summary":"A click ID lost in a redirect.","period":"Jun 2026","problem":"An ad campaign's conversion tag failed to register conversions on smartphones, and I had no tag manager access at the start.","did":["Worked from public evidence first, the page source and the ticket, before asking for access.","Traced it to a click-ID parameter dropped in the form mailer's redirect, made worse by Safari blocking the cookie fallback.","On another booking funnel I retested an earlier duplicate-event theory and it reversed: the count mixed two kinds of ping."],"checked":"Matched Chrome and Safari tests, and a hand-added parameter in Safari to confirm the fix.","result":"The client confirmed the diagnosis matched their own testing. The corrected booking report went out in Japanese and Thai.","why":"I worked from public evidence first, the ticket and the page source, before I asked for tag manager access.","split":"I tested in two browsers and proposed the fix. No agent step is logged.","figure":{"value":"Safari","label":"blocked the cookie fallback"},"image":{"src":"/render/case-lost-mobile-conversions-1200.webp","srcLarge":"/render/case-lost-mobile-conversions-2400.webp","alt":"A clay dragon with a magnifying glass looks at a gap in a dotted trail between a clay phone and a small clay shop, a bitten cookie beside it"},"stack":["Chrome DevTools","Safari","GTM","GA4"],"diagram":{"kind":"steps","title":"Narrowing the cause","steps":["Public evidence","ID lost in redirect","Safari blocks fallback"]}},{"slug":"ga4-overcount","title":"A GA4 over-count through a third-party booking form","cardTitle":"A GA4 over-count","summary":"I withdrew my first theory in writing.","period":"May 2026","problem":"An agency's GA4 count for a booking landing page beat the client's. The form sat on a third-party domain and I could not open the tag containers.","did":["Mapped every GA4 ID across the funnel to its container, with a console script that read each container.","Found form elements sharing one HTML id, so a trigger could match the wrong step, and saw the complete event reach one property twice.","With read access I saw the agency's tags were paused, so the double count came from another container. I withdrew my first hypothesis in writing."],"checked":"I re-checked every claim in the Japanese reply against what I had seen myself.","result":"The double firing was confirmed in an isolated test; my draft put it at roughly 100 percent inflation for one property.","why":"A console script that read each container's gtm.js replaced guessing which tag belonged to whom.","split":"I withdrew my first theory and took the speculation out of the Japanese reply. No agent step is logged.","figure":{"value":"About 100%","label":"inflation in my draft, for one property"},"image":{"src":"/render/case-ga4-overcount-1200.webp","srcLarge":"/render/case-ga4-overcount-2400.webp","alt":"A clay dragon points at two identical clay bar charts and a counter showing two beads"},"stack":["Chrome DevTools","GTM","GA4","JavaScript"],"diagram":{"kind":"steps","title":"The evidence chain","steps":["Map IDs","Trace containers","Test the form","Retract the theory"]},"cv":"Traced a GA4 conversion over-count through a third-party booking form and wrote the method up as a playbook."},{"slug":"php-emergency-patch","title":"An emergency PHP patch and a safe reopening","cardTitle":"An emergency PHP patch","summary":"No vendor patch, so I backported the fix.","period":"Oct 2026","problem":"Two critical remote-code-execution bugs hit PHP and an agency stopped its sites. A shop on an end-of-life OS ran PHP 7.2, which had no vendor patch.","did":["Built PHP 7.4.33 with the upstream fix backported, 17 files read line by line, and left only the patched php-fpm running.","Added Apache request limits and audited the logs for the exposure window; the site was opened to two IP addresses first, then everyone.","The same went for an estate of 11 sites, with a rollback set and a runbook of over 700 lines; the sites reopened in stages."],"checked":"About 14 hours after reopening: no 5xx errors, no PHP crashes. On staging, 39 pages answered 200.","result":"The shop reopened the evening of 22 October. The PHP 8.3 move stayed a later project: the payment plugin had no compatible version.","why":"PHP 7.2 had no vendor patch, so I backported the upstream fix. The PHP 8.3 move stayed a later project.","split":"I opened it in stages; the Japanese side chose to reopen on 7.4 before any PHP 8 move. In the 11-site job, sub-agents took the inventory.","figure":{"value":"14 h","label":"no 5xx errors after reopening"},"image":{"src":"/render/case-php-emergency-patch-1200.webp","srcLarge":"/render/case-php-emergency-patch-2400.webp","alt":"A clay dragon puts a large bandage patch on a small clay server rack, a shield with a check mark beside it"},"stack":["PHP","Apache","php-fpm","rpm","AWS load balancer"],"cv":"Built and rolled out an emergency PHP patch for an end-of-life shop, reopened with no 5xx errors in about the first 14 hours."},{"slug":"wordpress-upgrade","title":"A WordPress upgrade from 5.8 to current, then the regressions traced","cardTitle":"A WordPress upgrade, then regressions","summary":"One cause behind two regressions: a hand-edited plugin.","period":"Oct to Nov 2026","problem":"A company site on WordPress 5.8.3 with 25 plugins had to reach a patched PHP. News pages returned HTTP 500 on PHP 8.5.","did":["Traced the 500 to one implode() call with old argument order, rehearsed on a Docker copy, then upgraded the live site and all plugins without stopping it.","Crawled 418 URLs and fixed 13 contact forms whose settings had stopped sending mail.","On another site, icons vanished on 79 pages after an upgrade: a plugin edited by hand, overwritten by the update."],"checked":"Real mail delivery was confirmed on production. After the fix, 75 of 79 icon pages were right; four were 404, their ended events removed.","result":"The first upgrade ran with no stop. The client confirmed both fixes on the second site.","why":"I left the theme fix on develop, not master, because develop was 186 or more commits ahead.","split":"A teammate restored the backup, my agents diffed the plugins against it and upstream, and I traced both regressions to one cause.","figure":{"value":"75 of 79","label":"icon pages right after the fix"},"image":{"src":"/render/case-wordpress-upgrade-1200.webp","srcLarge":"/render/case-wordpress-upgrade-2400.webp","alt":"A small clay crane lifts a stack of web page tiles held with a taped puzzle piece; a clay dragon holds a wrench"},"stack":["WordPress","PHP 8.5","Docker","Playwright"],"diagram":{"kind":"bars","title":"Icon pages right after the fix","rows":[{"label":"Pages right","value":75,"of":79}],"caption":"75 of 79."}},{"slug":"order-batch-hardening","title":"Hardening a daily order batch with automated checks","cardTitle":"Hardening a daily order batch","summary":"Checks live on production; new batch on demo.","period":"Oct 2026","problem":"On a prize-draw shop, each campaign ID was typed by hand in three places. One miss left a test purchase without its prize items.","did":["Read the batch code: it filtered by campaign ID.","Wrote a new batch that derives yesterday's campaign IDs from the database and loops per ID.","Added a morning check that posts pass or fail to Slack, and a rule blocking a campaign page without its shipping-fee option."],"checked":"The whole path ran on a demo: sign-up, shipping payment, a draw, the batch and the alert.","result":"The checker, its cron entry and the publish block were live on production by 29 October. The new batch was still demo only at my last note.","why":"The order command broke on two IDs at once and was unsafe to run twice, so the new batch loops per ID and guards against a rerun.","split":"I wrote the checks and applied them on production only after approval. The new batch stayed on the demo. No agent step is logged.","figure":{"value":"Three places","label":"to type each campaign ID"},"image":{"src":"/render/case-order-batch-hardening-1200.webp","srcLarge":"/render/case-order-batch-hardening-2400.webp","alt":"A clay dragon with a clipboard checks parcels and prize capsules on a small conveyor beside an alarm clock with a check mark"},"stack":["PHP (Symfony)","bash","cron","Slack webhook"],"diagram":{"kind":"steps","title":"Three layers","steps":["Prevent","Derive","Detect"]},"cv":"Hardened a daily order batch with a morning checker and a publish block after a missed campaign entry."},{"slug":"menu-wipe-safe-writes","title":"A menu wiped on a live store, and the safe-write rule that followed","cardTitle":"A wiped menu, and the rule after","summary":"My own mistake, and the rule it left.","period":"Aug to Sep 2026","problem":"During an SEO round I changed a menu link through the Shopify API on the live store without sign-off. Rolling it back deleted a submenu, and no error came back.","did":["Reverted with menuUpdate. The nested children were not in my write, so the submenu was gone.","Restored the three collection links from another menu, and put the English labels back; the other five menus were untouched.","Wrote the rule: query nested items before any menuUpdate. After an earlier theme overwrite I had already moved to demo first."],"checked":"I verified the restored menu on the live store and that the other five menus were unchanged.","result":"The live menu was restored, and the incident, its timeline and the rule went into the project notes.","why":"menuUpdate keeps only the items it is sent, so a write without nested items deletes them.","split":"The error was mine: I changed the link without sign-off. I repeated the fix on staging with the children kept. No agent step is logged.","figure":{"value":"Five menus","label":"unchanged after the restore"},"image":{"src":"/render/case-menu-wipe-safe-writes-1200.webp","srcLarge":"/render/case-menu-wipe-safe-writes-2400.webp","alt":"A clay dragon lifts a fallen branch board back onto a hanging menu signpost"},"stack":["Shopify Admin GraphQL","OAuth","Playwright","Python"],"diagram":{"kind":"steps","title":"The safe-write rule","steps":["Query nested items","Back up","Write","Verify live"]}},{"slug":"subscription-checkout","title":"Testing a subscription checkout on a live store before release","cardTitle":"A subscription checkout before release","summary":"No real customer had subscribed yet.","period":"Nov 2026","problem":"A subscription feature built on staging had to be proven safe on the live store, with wording that matched the law and the system.","did":["Followed a teammate's test plan on the live store. The recurring charge made an extra paid test order; I drafted the note telling the warehouse not to ship it.","Found a test order stuck for a missing product record, and two wording errors: a retry promised though retries were off, and 3 days where the system allows 2.","Re-synced the demo, ran scripted and end-to-end checks, and kept a release checklist."],"checked":"The live store held 4 subscription contracts, all test orders, all cancelled.","result":"No real customer had subscribed yet, so fixes could still be made first. I drafted the release message saying so.","why":"I followed the plan and checked the admin state directly: the contract, the order and the account-page notice.","split":"A teammate wrote the test plan; the client added the missing product records. I drafted the release message and did not send it. No agent step is logged.","figure":{"value":"4 contracts","label":"all test, all cancelled"},"image":{"src":"/render/case-subscription-checkout-1200.webp","srcLarge":"/render/case-subscription-checkout-2400.webp","alt":"A clay shopping cart with parcels under a big looping arrow, a blank calendar card beside it, and a clay dragon giving a thumbs up"},"stack":["Shopify Admin API","Liquid","Python check scripts","headless browser"]},{"slug":"rebuild-proposal","title":"A technical proposal and decision records for rebuilding a legacy system","cardTitle":"Rebuilding a legacy system: the proposal","summary":"A slide brief became 12 decision records.","period":"Oct 2026","problem":"A business with an aging PHP site wanted a bilingual site with lead scoring and a CMS. I had to turn a slide brief, a team thread and the old site into a defensible proposal.","did":["Ran a structured interview of 40 design decisions that produced 12 decision records; any decision that depended on an open privacy-law question stayed proposed.","Wrote a 13-week phase 1 plan, 20 tickets in dependency order and a 31-question client questionnaire; compared four stacks in 16 rows.","Estimated 82 to 117 working days of development over seven lines of work; pricing stayed with the project manager."],"checked":"Coverage and consistency audits closed gaps, and security hotfixes for the old site became tickets.","result":"The proposal, 12 decision records, 20 tickets and the estimate are written and saved.","why":"I wrote the decisions down first, before I drafted the proposal.","split":"On review I corrected 11 factual points in the comparison. No agent step is logged.","figure":{"value":"82 to 117","label":"development days estimated"},"image":{"src":"/render/case-rebuild-proposal-1200.webp","srcLarge":"/render/case-rebuild-proposal-2400.webp","alt":"A clay dragon with a big pencil at a drafting table with a simple blueprint, a block model of a new building and a stack of blank cards"},"stack":["Markdown decision records","docx generation","HTML diagrams","Python"],"diagram":{"kind":"bars","title":"Estimate, in development days","rows":[{"label":"Low","value":82,"of":117},{"label":"High","value":117,"of":117}],"caption":"82 to 117."},"cv":"Wrote a technical proposal with 12 decision records, 20 tickets and an estimate for rebuilding a legacy site."},{"slug":"meetrec","title":"MeetRec: screen recorder with live translated subtitles","cardTitle":"MeetRec: live translated subtitles","summary":"About 16 of 18 sentences kept their meaning with Claude.","period":"Personal project","problem":"Japanese meetings move faster than I can take notes. I wanted a recording with subtitles in my language and a summary I can send afterwards.","did":["Captures screen and audio on macOS.","Streams speech to text and translates it as live subtitles.","Produces a structured summary and action items after the call."],"checked":"Tested on a real 90 second meeting segment, counting by hand which sentences kept their meaning.","result":"Apple's on-device translation kept the meaning in about 7 of 18 sentences, Claude in about 16 of 18. The app shows the quick one first, then swaps in the better one. A private-meeting switch keeps translation on the device.","why":"Apple's on-device translation is quick and Claude is better, so the app shows the quick one first and swaps in the better one.","split":"It is my own project, so the decisions were mine. Claude does the better translation inside the app; a private-meeting switch keeps translation on the device.","figure":{"value":"16 of 18","label":"sentences kept their meaning with Claude"},"image":{"src":"/render/case-meetrec-1200.webp","srcLarge":"/render/case-meetrec-2400.webp","alt":"A clay dragon in headphones listens to a small clay laptop showing a waveform and blank subtitle bars, speech bubbles above"},"stack":["Swift","SwiftUI","ScreenCaptureKit","Apple Speech","Claude"],"diagram":{"kind":"bars","title":"Sentences that kept their meaning","rows":[{"label":"Claude","value":16,"of":18},{"label":"On-device translation","value":7,"of":18}],"caption":"One real 90 second meeting segment; both counts are approximate."},"personal":true},{"slug":"store-finder","title":"An online store with a nationwide store finder","cardTitle":"A nationwide store finder","summary":"Shoppers find a nearby shelf.","period":"Current job","problem":"The brand sells online and through drugstores across Japan. It needed shoppers to find a nearby shelf, seasonal bundles to launch on schedule, and one person to own all of it for a Japanese-speaking client.","did":["Migrated 40+ products and variants from the client master sheet.","Built a searchable directory of drugstore locations with chain and prefecture filters, with Jest and Playwright tests wired into CI.","Shipped bundle campaign pages, shipping rules for remote islands, and a staging to production release flow."],"checked":"Searching Yokohama returns eight stores from four chains.","result":"The list grew from 61 locations in the first build to over 300 as chains were added. Every release goes to a staging theme first, then to production on a date agreed with the client.","why":"Shoppers buy in drugstores as well as online, so the store needed a way to find a nearby shelf.","split":"The client agrees each production date; one person owns the store end to end. No agent step is logged.","figure":{"value":"300+","label":"drugstore locations"},"image":{"src":"/render/case-store-finder-1200.webp","srcLarge":"/render/case-store-finder-2400.webp","alt":"A clay dragon holds a phone with a map pin beside a small clay town tile with shops and map pins"},"stack":["Shopify","Liquid","Jest","Playwright","GitHub Actions"]}]
+,frames={"hd":{"codec":"avc1.640028","header":"AWQAKP/hAB5nZAAorLYDwBE/LgLUBDQJAAADAAEAAAMAMA8YMuABAAZo6sCMsiz9+PgA","offset":[3480,102787,111685,121456,131012,212373,226448,246754,264238,358115,378541,397880,414650,510485,528535,546684,562815,648537,664627,683121,698287,780125,795063,811432,825892,905583,919440,934357,947055,1020841,1033640,1049027,1061733,1134994,1148070,1163212,1176307,1251908,1265399,1280768,1295145,1372804,1386634,1403579,1418160,1497090,1511545,1529177,1544257,1621059,1635017,1651788,1665880,1738067,1750996,1766976,1780725,1850894,1862468,1876413,1888878,1959504,1970350,1983566,1995668,2067807,2079408,2094032,2107370,2186176,2198760,2214379,2228483,2311763,2325593,2342060,2356914,2440459,2454700,2472086,2488856,2573454,2588807,2606798,2623559,2706309,2720659,2737959,2754488,2832441,2846907,2865346,2882465,2950937,2965854,2984670,3002772,3067594,3081168,3098217,3114633,3178815,3190883,3207666,3223586,3288409,3300959,3318339,3334120,3395685,3408334,3425896,3442881,3502143,3515111,3530575,3546871,3603765,3618211,3635745,3653951,3709278,3726413,3744169,3762097,3812547,3827777,3844485,3862334,3908296,3923388,3941681,3958937,4003322,4019500,4038896,4055583,4101456,4119409,4137436,4156731,4204582,4222821,4244389,4266023,4312498,4333009,4354324,4374827,4425608,4447248,4470667,4494694,4544636,4569382,4594357,4620324,4675401,4701272,4730649,4757163,4811396,4836889,4864344,4892372,4942837,4967571,4994288,5017794,5057165,5077739,5094778,5110083,5132190,5140281,5158104,5178581,5209755,5222559,5235221,5245955,5298074,5307310,5316470,5324589,5381279,5388606,5398828,5407994,5465667,5474782,5485255,5494045,5553027,5561990,5571835,5579854,5639921,5647685,5656725,5664222,5725891,5733403,5742140,5749687,5809052,5815310,5820941,5862384,5912250,5930306,5950240,5969028,6017518,6032991,6050042,6065302,6112203,6127357,6144786,6163161,6215941,6235330,6255235,6273016,6327283,6345426,6364845,6382036,6437124,6453920,6472128,6488595,6544095,6559635,6577164,6593559,6651889,6666328,6682432,6696632,6757064,6770210,6785160,6798978,6863213,6874289,6886771,6897941,6962235,6971956,6982402,6991851,7052394,7059822,7066362,7122150,7196151,7205114,7216877,7228113,7290050,7296405,7306669,7317188,7388592,7397551,7409494,7420209,7490096,7499703,7511765,7523147,7591815,7602197,7615133,7627514,7695916,7707086,7721249,7734294,7800743,7812024,7825852,7838791,7904755,7915629,7928959,7942273,8010606,8021860,8036272,8049763,8118358,8130062,8144090,8157495,8227606,8240038,8255109,8269322,8341065,8353672,8368595,8382833,8454114,8465980,8480315,8493396,8563778,8574850,8587888,8598979,8655005,8691958,8702231,8711596,8761268,8770821,8780060,8790377,8839261,8850709,8864864,8878738,8930579,8944034,8957754,8969791,9022968,9034691,9047890,9060302,9115267,9127124,9140960,9153607,9209124,9221990,9236694,9250522,9311744,9325190,9340682,9355980,9423983,9439475,9456171,9472131,9544811,9559030,9575250,9590491,9664865,9678475,9694278,9709264,9785132,9798669,9813579,9828295,9905818,9919975,9937014,9952782,10012652,10054218,10062856,10071309,10119933,10127070,10132492,10139108,10186692,10195172,10205929,10217658,10264103,10278787,10295367,10306656,10354783,10367822,10379981,10390515,10438153,10451712,10464217,10476371,10526588,10538660,10551751,10564002,10614894,10626837,10639300,10650266,10699330,10710272,10721258,10732551,10777606,10788556,10800436,10810911,10852494,10862434,10872797,10881723,10917969,10925665,10931991,10994824,11080203,11087841,11097646,11106782,11172980,11178633,11188692,11198503,11279519,11288365,11300273,11310855,11390747,11401536,11414808,11426444,11506972,11517710,11530521,11542409,11622492,11634297,11647795,11660488,11739710,11751756,11765273,11777824,11853088,11865933,11880064,11893380,11966357,11979522,11994020,12009101,12079572,12093195,12108501,12124527,12191974,12207123,12224015,12240887,12306200,12322228,12339634,12358222,12420875,12439071,12458248,12478611,12536922,12557419,12579098,12601260,12653427,12674887,12697936,12721661,12765599,12788139,12811922,12833358,12863997,12881575,12897102,12910602,12925860,12937135,12948351,12957553,12965604]},"uhd":{"codec":"avc1.640033","header":"AWQAM//hAB1nZAAzrLYB4AIfYC1AQ0CQAAADABAAAAMDAPGDLgEABmjqwIyyLP34+AA=","offset":[3799,353960,395139,438723,480090,750515,802468,882926,942776,1250169,1323348,1389409,1452384,1782301,1850862,1917124,1977868,2263233,2324580,2390223,2445196,2712071,2767875,2823361,2880116,3164558,3218671,3273717,3323161,3577442,3628174,3681388,3728915,3977998,4027628,4083240,4137443,4425185,4479093,4536064,4589662,4883243,4931954,4993322,5048842,5353306,5401626,5461329,5520344,5863831,5906812,5962247,6015940,6338748,6375522,6433205,6478987,6788694,6824364,6868188,6908064,7183706,7218133,7259048,7298933,7523715,7563399,7611443,7656955,7865778,7915879,7972169,8023472,8243504,8301451,8362536,8421866,8641620,8705390,8775375,8842719,9067459,9138357,9214802,9284770,9509414,9578858,9653449,9725755,9938755,10008674,10085899,10159342,10350946,10423726,10501917,10581952,10764759,10838225,10918386,10996451,11180381,11248001,11321514,11391848,11572980,11639066,11714473,11784454,11961903,12024380,12095289,12165423,12340672,12400572,12466780,12536517,12706626,12776038,12848513,12921045,13090082,13160678,13232459,13305392,13469866,13537710,13607991,13679997,13832299,13899263,13973347,14046758,14196683,14267209,14344618,14413720,14562707,14635837,14708483,14784130,14937102,15010891,15090542,15173010,15321389,15400708,15480328,15561257,15723233,15806029,15895317,15984870,16142324,16232676,16323090,16418157,16586588,16679165,16779223,16870338,17030197,17120634,17214805,17309717,17456603,17543403,17631461,17709153,17827167,17895663,17956313,18009697,18076775,18107360,18168126,18237854,18338674,18391131,18449660,18502537,18659699,18717919,18768690,18811923,18982117,19027755,19074980,19120663,19292388,19342913,19393280,19441825,19617890,19673770,19725444,19774279,19952232,20004946,20055160,20099524,20283223,20331303,20377345,20423530,20606021,20648774,20680338,20808385,20952935,21024139,21095295,21163683,21317228,21379393,21446744,21509201,21656953,21719481,21788711,21858101,22023809,22100556,22180128,22256608,22434005,22511499,22589599,22659772,22831823,22901135,22973334,23043226,23219681,23287520,23361819,23434671,23619149,23687901,23758541,23822568,24009574,24073289,24137493,24197708,24392440,24448000,24506055,24560531,24752997,24803827,24855027,24903311,25089388,25132698,25166604,25335783,25556509,25610583,25667787,25724868,25941491,25989410,26041731,26093822,26312725,26365184,26421426,26474397,26685196,26736937,26793388,26846526,27050176,27103667,27160953,27217932,27419138,27474315,27534523,27593738,27789492,27843168,27902696,27960103,28153672,28207042,28267134,28326156,28527412,28582937,28644791,28705971,28910747,28968561,29031509,29093413,29302069,29362561,29428061,29490399,29704123,29764866,29831081,29894380,30105230,30164035,30226818,30286147,30490410,30546103,30603688,30655463,30831210,30943587,30989094,31033109,31181920,31226522,31267262,31312713,31455329,31505520,31560599,31615736,31767507,31823744,31879452,31933555,32092239,32144549,32199145,32253308,32413197,32463709,32523221,32577430,32742475,32796787,32857637,32915416,33097288,33157366,33222725,33287032,33486998,33555654,33628054,33699204,33913100,33983317,34055266,34125427,34345637,34413972,34486987,34556074,34780455,34849953,34921731,34991863,35221552,35295825,35374821,35451414,35642526,35771178,35817426,35859973,36004260,36045379,36080284,36121084,36263365,36314304,36367650,36423118,36562723,36622910,36687545,36741760,36886244,36946615,37001818,37053548,37194267,37254128,37309184,37365887,37511536,37569480,37625892,37679164,37829791,37884096,37938246,37988349,38131060,38179773,38226849,38276809,38407450,38454410,38499798,38543464,38661656,38704684,38747714,38787171,38893715,38929298,38956437,39151307,39406243,39463849,39518895,39573408,39798519,39843237,39893119,39944937,40186711,40239665,40297666,40354371,40594468,40650542,40711005,40767417,41007267,41065123,41125105,41183695,41431945,41492648,41554555,41615684,41860160,41920562,41983288,42043641,42274979,42336860,42398789,42461159,42692374,42754617,42818597,42884748,43107340,43170478,43236690,43302596,43511757,43579434,43649542,43719885,43921430,43989975,44060559,44133711,44326559,44398203,44471952,44547049,44726879,44803731,44884119,44965154,45124327,45204886,45283090,45358797,45482596,45554785,45625743,45689808,45772853,45822316,45864430,45900891,45942722,45974061,46004542,46031951,46056947]}}
+
+const $=q=>document.querySelector(q),el=id=>$('#'+id),stage=$('section'),canvas=$('canvas'),ctx=canvas.getContext('2d',{alpha:false}),rm=matchMedia('(prefers-reduced-motion: reduce)')
+const memory=new Map(),pending=new Set(),cap=innerWidth<750?6:10,clamp=x=>Math.min(1,Math.max(0,x))
+let origin=0,clock=0;let step=1;let playing=false,muted=true,flow=0,desired=0,painted=-1,dir=1,prev=0,token=0,max=1,dirty=true,drag=false
+const labels=[[207,254,'01   /   RYUEST','Route the brief'],[255,312,'02   /   TAKUMI','Assemble the first version'],[313,364,'03   /   KENSHU','Scan for defects'],[365,410,'04   /   HAYATE','Handle small edits'],[411,464,'MANGKORN','Four agents. One workflow.']]
+function ramp(a,b,x){const v=clamp((x-a)/(b-a));return v*v*(3-2*v)}
+function request(){if(!token)token=requestAnimationFrame(draw)}
+const movie=document.createElement('video'),still=new Image(),pick={value:'auto'}
+movie.playsInline=true;movie.muted=true;movie.preload='none'
+still.fetchPriority='high'
+still.onload=()=>{dirty=true;request()};const poster=()=>innerWidth<=740&&innerWidth*devicePixelRatio<1440?'assets/intro.webp':'assets/hero.webp'
+still.src=poster()
+const hiRes=()=>pick.value==='uhd'||(pick.value==='auto'&&innerWidth>740&&innerWidth*devicePixelRatio>1920&&!navigator.connection?.saveData)
+let high=hiRes(),gen=0,meta,url,decoder,mode,ready=false,failed=false,streaming=false
+let lastView=-1, lastGallery=-1;let lastGoal=0,velocity=0,changedAt=0,stalled=0,activeDecode=0,whole=false
+const chunks=new Map(),jobs=new Map(),busy=new Set(),attempts=new Map()
+const chunkOf=i=>Math.floor(i/8)
+const boundary=k=>Math.min(485,k*8)
+const byteStart=k=>k===0?0:meta.offset[boundary(k)]
+const valid=k=>k>=0&&k<=chunkOf(484)
+function fail(){
+ if(!failed&&!high){failed=true;el('error').hidden=false;halt()}
+ else if(high){pick.value='hd';source()}
+}
+function retire(){
+ for(const x of jobs.values())x.abort()
+ jobs.clear();busy.clear();activeDecode=0
+ if(decoder&&decoder.state!=='closed')decoder.close()
+ decoder=null
+ for(const f of memory.values())f.close()
+ memory.clear()
+}
+function nativeMode(){
+ if(mode==='native')return
+ retire();mode='native';ready=false;dirty=true
+ movie.src=url;movie.preload='none';request()
+}
+function source(){
+ gen++;retire();chunks.clear();attempts.clear();whole=false
+ movie.pause();movie.removeAttribute('src');movie.load()
+ high=hiRes();mode='idle';ready=false;failed=false;dirty=true;el('error').hidden=true
+ meta=frames[high?'uhd':'hd'];url='assets/'+(high?'uhd':'hd')+'.mp4'
+ velocity=lastGoal=changedAt=stalled=0;streaming=false;request()
+}
+function boot(){
+ if(mode!=='idle')return
+ if(!window.VideoDecoder||location.protocol==='file:')return nativeMode()
+ let g=gen
+ mode='codec'
+ try{
+  decoder=new VideoDecoder({output:f=>{
+   if(g!==gen||mode!=='codec'){f.close();return}
+   const i=f.timestamp; if((i%4===3||i===484)&&busy.delete(i-i%4))activeDecode--
+   memory.get(i)?.close();memory.set(i,f)
+   while(memory.size>(high?18:13)){
+    let victim=-1,m=-1
+    for(const j of memory.keys()){
+     let distance=(j-desired)*dir,weight=distance<0?-distance*2.5:distance
+     if(weight>m){m=weight;victim=j}
+    }
+    memory.get(victim).close();memory.delete(victim)
+   }
+   if(!opening&&!playing&&i===desired&&flow<484&&i>0&&(painted!==i||dirty))paint(i,f)
+   request()
+  },error:()=>{if(g===gen)nativeMode()}})
+  decoder.configure({codec:meta.codec,description:Uint8Array.from(atob(meta.header),x=>x.charCodeAt(0)),optimizeForLatency:true})
+  ready=true
+ }catch(e){nativeMode()}
+}
+function iAtStart(){return desired===0&&flow===0}
+function pull(k){
+ if(!valid(k)||chunks.has(k)||jobs.has(k)||jobs.size>=2||whole)return
+ const start=byteStart(k),end=byteStart(k+1),g=gen,c=new AbortController()
+ jobs.set(k,c)
+ fetch(url,{signal:c.signal,headers:{Range:'bytes='+start+'-'+(end-1)}}).then(async r=>{
+  if(g!==gen||c.signal.aborted)return
+  if(r.status===200){
+   if(!playing&&iAtStart()){c.abort();return}
+   whole=true
+   for(const [j,ctl] of jobs)if(j!==k)ctl.abort()
+   let bytes=0,j=0,all=new Uint8Array(meta.offset[485]),reader=r.body.getReader()
+   for(;;){
+    let {value,done}=await reader.read()
+    if(g!==gen||c.signal.aborted)return
+    if(done)break
+    all.set(value,bytes);bytes+=value.length
+    while(valid(j)&&bytes>=byteStart(j+1)){
+     chunks.set(j,all.subarray(byteStart(j),byteStart(j+1)));j++;request()
+    }
+   }
+   if(bytes!==all.length)throw Error('Incomplete movie')
+  }else{
+   if(r.status!==206||!r.headers.get('content-range')?.startsWith('bytes '+start+'-'+(end-1)+'/'))throw Error('Invalid range')
+   let a=new Uint8Array(await r.arrayBuffer())
+   if(g===gen&&!c.signal.aborted){
+    if(a.length!==end-start)throw Error('Invalid length')
+    chunks.set(k,a)
+   }
+  }
+ }).catch(()=>{
+  if(g!==gen||c.signal.aborted)return
+  whole=false
+  if(attempts.has(k))nativeMode()
+  else attempts.set(k,true)
+ }).finally(()=>{if(g===gen&&jobs.get(k)===c){jobs.delete(k);request()}})
+}
+function decode(group){
+ if(group<0||group>484||busy.has(group)||activeDecode>=2)return
+ const k=chunkOf(group),a=chunks.get(k)
+ if(!a)return
+ const base=byteStart(k),g=gen,d=decoder
+ busy.add(group);activeDecode++
+ try{
+  for(let j=group;j<Math.min(group+4,485);j++){
+   d.decode(new EncodedVideoChunk({type:j===group?'key':'delta',timestamp:j,data:a.subarray(meta.offset[j]-base,meta.offset[j+1]-base)}))
+  }
+  clearTimeout(d.drainTimer)
+  d.drainTimer=setTimeout(()=>{if(g===gen&&mode==='codec'&&busy.size)d.flush().catch(()=>{if(g===gen)nativeMode()})},44)
+ }catch{nativeMode()}
+}
+movie.onloadeddata=()=>{if(mode==='native'){ready=true;if(desired>0&&flow<484)movie.currentTime=(desired+.18)/24;request()}}
+movie.onseeked=()=>{
+ if(mode!=='native'||playing||flow>=484||!desired||movie.seeking||movie.readyState<2)return request()
+ const at=Math.min(484,Math.floor(movie.currentTime*24))
+ if(at===desired||Math.abs(at-desired)<Math.abs(painted-desired))paint(at,movie)
+ if(at!==desired)movie.currentTime=(desired+.18)/24
+}
+movie.onerror=()=>{if(mode==='native'&&movie.hasAttribute('src'))fail()}
+
+function show(i){
+ if(failed)return
+
+ if(i===0&&still.naturalWidth&&(dirty||painted!==0)&&(!opening))paint(0,still)
+ if(!i&&mode==='codec'&&chunks.has(0)&&dir>0&&!memory.has(1)&&memory.size<8)decode(0)
+ if(!playing&&((i===0&&still.naturalWidth)||flow>=484||i===0&&mode==='idle'))return
+ boot()
+ if(mode==='native'){
+  if(!streaming){streaming=true;movie.preload='auto';movie.load()}
+  if(!ready||movie.readyState<2||movie.seeking)return
+  let at=Math.min(484,Math.floor(movie.currentTime*24))
+  if((at!==painted||dirty)&&(playing||at===i||Math.abs(at-i)<Math.abs(painted-i)))paint(at,movie)
+  if(playing){
+   if(Math.abs(movie.currentTime-clock)>.18&&clock<20.16)movie.currentTime=clock
+   if(movie.paused&&i<484)movie.play().catch(()=>{})
+  }else if(at!==i)movie.currentTime=(i+.18)/24
+  return
+ }
+ if(i!==lastGoal){
+  const now=performance.now(),dt=now-changedAt
+  velocity=dt>90||Math.abs(i-lastGoal)>23?0:Math.min(9,Math.abs(i-lastGoal)*16.67/Math.max(10,dt))
+  lastGoal=i;changedAt=now
+ }
+ let k=chunkOf(i),direction=dir
+ if(!chunks.has(k)&&!whole&&!jobs.has(k)&&jobs.size>=2){
+  for(let [idx,ctl] of jobs)if(Math.abs(idx-k)>2){ctl.abort();jobs.delete(idx)}
+ }
+ pull(k)
+ if(!rm.matches&&(chunks.has(k)||jobs.has(k))){
+  for(let n=1;n<=(playing||velocity>.4?5:2);n++){
+   let next=k+n*direction
+   if(!chunks.has(next)){
+    pull(next)
+    if(!jobs.has(next)||n===1&&jobs.size>1)break
+   }
+  }
+ }
+ let group=i-i%4
+ if(!memory.has(i)){
+  if(chunks.has(k))decode(group)
+  else for(let j=k-direction;valid(j)&&Math.abs(j-k)<9;j-=direction){
+   if(!chunks.has(j))continue
+   let edge=direction===1?boundary(j+1)-1:boundary(j)
+   if((edge-painted)*direction>0&&!memory.has(edge))decode(edge-edge%4)
+   break
+  }
+ }
+ if(mode!=='codec')return
+ if(performance.now()-changedAt<58&&!rm.matches){
+  let step=Math.max(1,Math.round(velocity))
+  for(let n of [step,Math.min(high?11:8,step*2),Math.min(high?10:7,Math.max(5,step*3))]){
+   let next=i+direction*n
+   if(next>=0&&next<=484&&!memory.has(next)&&activeDecode<2)decode(next-next%4)
+  }
+ }
+ if(memory.has(i)){
+  if(painted!==i||dirty)paint(i,memory.get(i))
+ }else{
+  let best=painted
+  for(let j of memory.keys())if((j-painted)*direction>0&&(i-j)*direction>=0&&Math.abs(j-i)<Math.abs(best-i))best=j
+  if(best!==painted)paint(best,memory.get(best))
+ }
+}
+
+// colour of the picture's edge while the light of the tunnel fades, measured in the film: [position, red, green, blue]
+const VEIL=[[168,6,12,21],[170,70,80,94],[172,108,118,130],[173.5,140,146,153],[175.2,152,157,163],[176.5,138,145,151],[177.9,106,116,126],[179.2,76,87,97],[180.4,32,44,56],[181,13,22,34],[183,6,12,21]]
+function veil(v){
+ let n=1
+ while(n<VEIL.length-1&&v>VEIL[n][0])n++
+ const a=VEIL[n-1],b=VEIL[n],u=clamp((v-a[0])/(b[0]-a[0]))
+ return '#'+[1,2,3].map(j=>Math.round(mix(a[j],b[j],u)).toString(16).padStart(2,'0')).join('')
+}
+function paint(i,src){
+ const sw0=src.displayWidth||src.videoWidth||src.naturalWidth,sh0=src.displayHeight||src.videoHeight||src.naturalHeight
+ let w=canvas.width,h=canvas.height,mob=h>w*1.02
+ let move=opening?0:ramp(11,42,Math.min(i,flow)),deep=ramp(42,105,i)*(1-ramp(162,179,i))
+ let initial=mob?Math.min(1.39*w,h*.73):Math.min(.864*w,h*1.64)
+ let focus=1+.33*ramp(175,209,i)-.27*ramp(409,424,i)+.31*ramp(434,450,i);let normal=mob?Math.min(w*1.25*focus,h*1.32):Math.min(Math.max(w,h*16/9),Math.min(h*2.42,w*1.18))
+ let width=initial+(normal-initial)*move+deep*(Math.max(w,h*16/9)-normal)
+ const wide=ramp(169,180,i)*(1-ramp(202,214,i))
+ width=mix(width,Math.min(w*1.008,h*1.38),wide)
+ let height=width*9/16,x=w*(.5+(mob?0:.215)*(1-move))-width/2,y=h*(.5+(mob?.152:0)*(1-move)-(mob?.112:0)*ramp(169,190,i))-height/2
+ y=mix(y,h*(mob?.35:.409)-height/2,wide)
+ let c=i<66?'#eef0f2':i>168&&i<183?veil(i):'#060c15'
+ if(x>0||y>0||x+width<w||y+height<h){ctx.fillStyle=c;ctx.fillRect(0,0,w,h)}
+ let right=x+width,bot=y+height
+ const strips=[[x,width,0,sw0]]
+ if(x>0)strips.unshift([0,x+1,0,1])
+ if(right<w)strips.push([right-1,w-right+1,sw0-1,1])
+ for(let [l,s,u,v] of strips){
+ if(y>0)ctx.drawImage(src,u,0,v,1,l,0,s,y+1)
+ if(bot<h)ctx.drawImage(src,u,sh0-1,v,1,l,bot-1,s,h-bot+1)
+ ctx.drawImage(src,u,0,v,sh0,l,y,s,height)}
+ function fog(a,b,c1,d,color,strength){let g=ctx.createLinearGradient(a,b,c1,d);g.addColorStop(0,color);g.addColorStop(1,color+'00');ctx.globalAlpha=strength;ctx.fillStyle=g;ctx.fillRect(0,0,w,h);ctx.globalAlpha=1}
+ if(i<43&&!mob)fog(w*.32,0,w*.497,0,'#eef0f2',1-move)
+ if(mob||height<h){let f=Math.max(.001,Math.min(h*.15,height*mix(mob&&i>175?.178:.105,.106,wide)))
+ fog(0,y,0,y+f,c,1);fog(0,bot,0,bot-f,c,1)}
+ if(i>42&&width<w){
+  const len=Math.min(w*.06,width*.05)
+  fog(x,0,x+len,0,c,1);fog(right,0,right-len,0,c,1)
+ }
+ if(canvas.dataset.srcWidth!==String(sw0))canvas.dataset.srcWidth=sw0;painted=i;dirty=false
+}
+
+const art=["assets/obj0.webp","assets/obj1.webp","assets/obj2.webp","assets/obj3.webp","assets/obj4.webp","assets/obj5.webp","assets/obj6.webp","assets/obj7.webp","assets/obj8.webp","assets/meet.png","assets/obj10.webp",,"assets/truck.webp","assets/shop.webp","assets/leng.webp"];
+const deck=[
+[9,'MeetRec','Live translation','Record meetings and read live subtitles in your language.','#98d6ff'],
+[12,'Night truck','Real-time 3D','A dragon truck on a wet mountain road at dusk. Press Drive it and it runs live in your browser.','#ff9a5c'],
+[13,'Order twice, pay once','Backend','The internet is slow, so you press Order again. Do you pay twice? Order a bowl and find out.','#ffb56b'],
+[14,'What did the note leave out?','AI checker','A note to the team can lose something the client asked for. Leng, an AI checker, looks for it.','#a9ddd6'],
+[10,'Store finder','Commerce','I built a drugstore finder for a brand’s online store. Its list grew from 61 locations to more than 300.','#ff926c'],
+[1,'Lost clicks','Mobile analytics','A redirect dropped the click ID. I traced the handoff and compared the results across browsers.','#5cceff'],
+[2,'Counted twice','Analytics','Two booking reports disagreed. I withdrew my first explanation and isolated a duplicate event.','#ffc569'],
+[6,'Missing menu','Store recovery','My rollback erased a submenu. I restored it and changed how I check nested links before a write.','#ff816e'],
+[3,'Safe reopening','Incident response','A legacy shop needed a fix before it could reopen. I backported the patch and checked the recovery.','#99afff'],
+[4,'Upgrade path','Web platform','Two regressions after an upgrade led back to a single hand-edited plugin.','#6fdac4'],
+[5,'Order checks','Automation','A campaign ID was entered in three places. I added a publish block and a morning check to catch a missed entry.','#ffc68b'],
+[7,'Recurring orders','Checkout QA','I followed a checkout test through the next charge and drafted the note telling the warehouse not to ship the extra order.','#89dbff'],
+[8,'Rebuild plan','Architecture','I turned a brief for a bilingual site into 12 decision records and 20 tickets.','#b3b0ff'],
+[0,'The AI team','Workflow design','After the first real request, I removed two steps. Today, four roles handle routing, building, review and quick edits.','#ffa76a']]
+
+const N=deck.length,ABOUT=N,END=N+1,TEAM=N-1,RIDES=[1,2,3],LIVE=id=>id>=12&&id<=14
+cases[12]={
+ stack:['WebGPU','WGSL','Blender','Web Audio'],
+ problem:'This site is where I collect my work and show what I can do. I wanted one piece you can play with, not just read about.',
+ did:['Set the look, the road and how the drive should feel, then directed AI agents through ten versions.',
+  'Drove every version and said what was wrong: leaves that flickered, an engine that sounded like a small car, a reverse gear that did not sound like one.',
+  'The truck and the road are built in Blender and run on a renderer made for this one scene, with no game engine.'],
+ checked:'A separate AI reviewer looked for faults and sent several versions back. The page also times the graphics chip first and picks a pace it can hold.',
+ result:'A truck anyone can drive in the browser: about 17 MB, nothing to install. It needs WebGPU; other browsers get a film of the same road.'}
+
+cases[13]={
+ stack:['Cloudflare Workers','SQLite','WebGL 2','Blender'],
+ problem:'At work I met a daily job that creates a client’s orders and was not safe to run twice. A shop has the same problem when the internet is slow and a customer presses Order again.',
+ did:['I decided what it had to be, and AI agents built it. I sent back the first version, a pretty noodle shop with no point. It had to show a real problem.',
+  'In my version every order carries its own number, and the database refuses a second order with the same one. If the repeat asks for something else, like an extra egg, the shop asks the customer first.',
+  'The version without protection sits next to it. Five presses, five bowls.'],
+ checked:'57 automatic tests check the server’s code. It was then broken on purpose in 29 ways, and the tests caught every one. A separate AI reviewer attacked it and could not make it double an order.',
+ result:'A hundred copies of one order sent at once make one bowl. So does the same order sent again after the server is killed in the middle. Not solved: two changes to one order that arrive in the wrong order. On this page the shop runs in your browser, by the same rule. No real payment is taken.'}
+
+cases[14]={
+ stack:['Cloudflare Workers','Gemini','WebGL 2','Durable Objects'],
+ problem:'I pass requests from Japanese clients to a team in Bangkok. If my note leaves something out, the team cannot know.',
+ did:['I had an old chat bot called Leng that I no longer used. I had it remade as a checker for notes like mine, and AI agents built it.',
+  'I asked for a look nobody else has. The letter and the note are written on live paper lanterns. What the note already says folds away. When it is complete, the lantern becomes a paper dragon and carries the note to Bangkok.',
+  'The AI has to quote the words it relies on. Ordinary code has the last word on days and clock times, and doubts a quote that does not match the note.'],
+ checked:'Separate AI agents wrote 30 test notes, kept sealed until the code was frozen. In three runs Leng found 34 of the 36 gaps each time, with 5, 6 and 4 false alarms. The same AI asked the plain way found about as many, but raised 23 and 28 false alarms. An earlier sealed test failed, with 15 to 20 false alarms.',
+ result:'On this page Leng plays back its recorded answers to two prepared notes. One of the two letters is there because Leng gets it wrong and a person has to see it. The letters are invented, and a person should still read the note last.'}
+
+// All poses are evaluated from scroll position, with no independent render loop.
+const glass=el('lens'), data=new Map(),loading=new Set(),fallback=el('poster')
+let gl,program,U={},monitor,monitorReady=false,unavailable=false,lastRendered=''
+let underlayWidth=1,underlayHeight=1
+const metalColors=[
+ [.62,.66,.72],[.021,.069,.18],[.027,.035,.054],[.78,.85,.94],[.109,.15,.22],[.006,.01,.015],
+ [.85,.34,.105],[.16,.39,.72],[1,.27,.044],[.47,.83,1],[1,1,1],[.82,.83,.85],[.001,.009,.019],
+ [.05,.55,1],[.11,.9,.7],[.03,.19,.34],[.01,.02,.03],[.94,.54,.21],[.84,.073,.012],[0,0,0]]
+const modelVS=`#version 300 es
+precision highp float;
+layout(location=0) in vec3 pos;
+layout(location=1) in vec3 nor;
+layout(location=2) in float material;
+layout(location=3) in vec3 offset;
+uniform vec3 angle;
+uniform vec4 lens;
+uniform float spread;
+uniform float aspect;
+out vec3 vN;
+out vec3 vP;
+out vec3 vObj;
+flat out int mat;
+mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,s,-s,c);}
+vec3 spin(vec3 a){a.yz=rot(angle.x)*a.yz;a.xz=rot(-angle.y)*a.xz;a.xy=rot(angle.z)*a.xy;return a;}
+void main(){
+ vObj=pos/6000.;
+ vec3 p=spin(vObj+spread*offset/48.);
+ vN=spin(nor);
+ vP=p;
+ mat=int(material+.5);
+ float w=lens.w-p.z;
+ gl_Position=vec4(p.xy*vec2(1./aspect,1.)*lens.z+lens.xy*w, .35*w-1.,w);
+}`
+const modelFS=`#version 300 es
+precision highp float;
+in vec3 vN;
+in vec3 vP;
+in vec3 vObj;
+flat in int mat;
+uniform vec3 palette[20];
+uniform vec3 tint;
+uniform float shaft;
+uniform float gain;
+uniform vec4 lens;
+uniform sampler2D panel;
+uniform highp sampler2D underlay;
+uniform bool composite;
+out vec4 color;
+// Ordinary depth testing selects the nearest face. Apply opacity once per
+// model, never once per triangle. Only a dissolve needs an earlier layer.
+vec4 shadeLayer(vec3 rgb){
+ vec4 src=vec4(clamp(rgb,0.,1.)*gain,gain);
+ if(!composite)return src;
+ return src+(1.-gain)*texelFetch(underlay,ivec2(gl_FragCoord.xy),0);
+}
+float light(vec3 r,vec3 n,float inner,float outer){
+ return smoothstep(outer,inner,dot(r,normalize(n)));
+}
+float band(float a,float w,float f){return 1.-smoothstep(w,w+f,abs(a));}
+float noise(vec2 uv){return fract(52.982*fract(dot(uv,vec2(.06711056,.00583715))));}
+void main(){
+ vec3 N=normalize(vN),V=normalize(vec3(0,0,lens.w)-vP);
+ if(dot(N,V)<0.)N=-N;
+ vec3 R=reflect(-V,N);
+ float fr=pow(1.-max(0.,dot(N,V)),4.);
+ float satin=(mat==0||mat==4||mat==17)?1.:.25;
+ float soft=.026+.068*satin;
+ float strip=R.x-.28*R.y-.41*shaft;
+ vec3 env=vec3(.035,.045,.062)+vec3(.32,.37,.49)*max(R.y,0.);
+ env+=vec3(.24,.29,.35)*smoothstep(.58,.97,R.z);
+ env+=vec3(1.12,1.06,1.)*light(R,vec3(-.55,.85,.5),.965,.48)*2.;
+ env+=vec3(.79,.92,1.)*band(strip+.64,.10,soft)*smoothstep(-.4,.25,R.y)*5.;
+ env+=vec3(.86,.94,1.)*band(strip+.47,.007,soft*.65)*2.;
+ env+=tint*band(strip-.78,.05,soft+.03)*smoothstep(-.64,.4,R.y)*4.;
+ env+=vec3(1.,.92,.84)*band(R.y-.65+.14*R.x,.09,soft)*2.;
+ env+=vec3(.71,.84,1.)*band(R.y+.59+.12*R.x,.018,soft)*1.3;
+ env+=.5*tint*light(R,vec3(.9,.04,-.38),.955,.52);
+ float glint=light(R,vec3(.29+shaft,.48,.77),.997,.968);
+ float lambert=.085+.58*max(0.,dot(N,normalize(vec3(-.4,.9,.74))))+.15*max(0.,N.x);
+ vec3 albedo=palette[mat];
+ float occl=mix(.35,1.,smoothstep(-1.7,.9,vP.y))*(.65+.35*smoothstep(-1.,1.,vP.z));
+ float brush=.78+.22*smoothstep(-1.,1.,vP.x-.57*shaft);
+ occl*=brush;
+ env*=.90+.10*sin(3.*vP.y+shaft*1.73);
+ env+=vec3(1.,.96,.89)*band((vP.x-.5*vP.y)+shaft*1.6,.04,.45)*.20;
+ vec3 rgb=(env*mix(albedo,vec3(.91),fr*.78)+lambert*albedo*.38+glint*.78)*occl;
+ rgb+=fr*(.14+.49*max(0.,N.y))*mix(tint,vec3(1.),.55);
+ if(mat==5||mat==12)rgb=albedo*(env*.35+lambert)+fr*.1*tint;
+ if(mat==8||mat==9||mat==13||mat==14)rgb=albedo*2.4;
+ if(mat==15||mat==7)rgb+=vec3(.02,.075,.16)*max(0.,R.z);
+ if(mat==19){
+   vec2 uv=vec2(.5+vObj.x/4.41,.5-(vObj.y+.02)/2.65);
+   vec3 pic=texture(panel,uv).rgb;
+   color=shadeLayer(pic+.033*env+vec3(.002,.008,.013)+fr*.11);return;
+ }
+ rgb*=1.+(noise(gl_FragCoord.xy)-.5)*(.04+.07*satin);
+ rgb=clamp((rgb*(2.51*rgb+.03))/(rgb*(2.43*rgb+.59)+.14),0.,1.);
+ rgb=pow(rgb,vec3(.46));
+ color=shadeLayer(rgb);
+}`
+function lose(){
+ unavailable=true;lastRendered='';glass.hidden=true;request()
+}
+function prepare(){
+ if(program||unavailable)return
+ if(!window.DecompressionStream){lose();return}
+ try{
+ gl=glass.getContext('webgl2',{alpha:true,antialias:true,depth:true,preserveDrawingBuffer:false,premultipliedAlpha:true})
+ if(!gl)throw Error('No 3D context')
+ glass.addEventListener('webglcontextlost',lose)
+ program=gl.createProgram()
+ for(let [kind,source] of [[gl.VERTEX_SHADER,modelVS],[gl.FRAGMENT_SHADER,modelFS]]){
+  let sh=gl.createShader(kind);gl.shaderSource(sh,source);gl.compileShader(sh)
+  if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh))
+  gl.attachShader(program,sh);gl.deleteShader(sh)
+ }
+ gl.linkProgram(program)
+ if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program))
+ gl.useProgram(program)
+ for(let key of ['angle','lens','spread','aspect','palette','gain','tint','shaft'])U[key]=gl.getUniformLocation(program,key)
+ gl.uniform3fv(U.palette,metalColors.flat())
+ gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LESS);gl.disable(gl.BLEND)
+ U.composite=gl.getUniformLocation(program,'composite')
+ gl.uniform1i(gl.getUniformLocation(program,'underlay'),1)
+ gl.activeTexture(gl.TEXTURE1)
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture())
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST)
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4))
+ gl.activeTexture(gl.TEXTURE0)
+ gl.clearColor(0,0,0,0)
+ let tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([8,9,12,255]));gl.generateMipmap(gl.TEXTURE_2D)
+ monitor=new Image()
+ monitor.onload=()=>{
+  if(unavailable)return
+  try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,monitor);gl.generateMipmap(gl.TEXTURE_2D);monitorReady=true;invalidate()}
+  catch{invalidate()}
+ }
+ if(location.protocol==='file:'){
+   window.localPanel=url=>{monitor.src=url}
+   let code=document.createElement('script')
+   code.src='assets/screen.js';code.onload=code.onerror=()=>code.remove();document.head.appendChild(code)
+  }else monitor.src='assets/meet.png'
+ }catch(e){console.warn('Studio fallback',e.message);lose()}
+}
+function invalidate(){lastRendered='';lastGallery=-100;request()}
+window.receiveForm=async(id,base)=>{
+ try{
+  const raw=Uint8Array.from(atob(base),v=>v.charCodeAt(0))
+  const stream=new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))
+  const buf=await new Response(stream).arrayBuffer()
+  if(unavailable)return
+  const size=new DataView(buf).getUint32(0,true)*14
+  const vao=gl.createVertexArray();gl.bindVertexArray(vao)
+  function send(kind,arr){gl.bindBuffer(kind,gl.createBuffer());gl.bufferData(kind,arr,gl.STATIC_DRAW)}
+  send(gl.ARRAY_BUFFER,new Uint8Array(buf,4,size))
+  for(let [loc,n,type,norm,at] of [[0,3,gl.SHORT,false,0],[1,3,gl.BYTE,true,6],[2,1,gl.UNSIGNED_BYTE,false,9],[3,3,gl.BYTE,false,10]]){
+   gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,n,type,norm,14,at)
+  }
+  send(gl.ELEMENT_ARRAY_BUFFER,new Uint8Array(buf,4+size))
+  data.set(id,{vao,count:(buf.byteLength-4-size)/4})
+  invalidate()
+ }catch{invalidate()}
+}
+function need(id){
+ if(id===undefined||id===0||LIVE(id)||loading.has(id))return
+ loading.add(id)
+ if(!unavailable){
+  prepare()
+  if(!unavailable){
+   let js=document.createElement('script')
+   js.async=true;js.src='assets/form'+id+'.js';js.onload=js.onerror=()=>js.remove()
+   document.head.appendChild(js)
+  }
+ }
+}
+const poses={
+ 9:[.11,-.37,.077,4.45,.89],10:[.71,-.18,-.26,4.58,1.34],
+ 1:[.35,-.57,.15,4.04,1.18],2:[.31,-.52,.11,4.10,1.51],
+ 6:[.26,-.42,.17,4.05,1.26],3:[.21,-.42,.08,4.05,1.29],
+ 4:[.30,-.43,.15,4.72,1.25],5:[.42,.52,-.12,4.69,1.28],
+ 7:[.18,-.31,.14,3.96,1.39],8:[.21,-.43,.18,4.28,1.19],
+ 11:[.12,.4,-.028,5.66,1.26]
+}
+function artUrl(id){return id===11?'assets/hero.webp':art[id]}
+function renderModels(shots,detail=false){
+ if(!detail&&dialog.open&&filmDetail!==null){paintCase();return}
+ const best=shots.reduce((a,b)=>a&&a.fade>b.fade?a:b,null)
+ const target=detail?glass.parentNode:stage,width=target.clientWidth,height=target.clientHeight
+ if(!width||!height)return
+ const portrait=height>width*1.02
+ const signature=String(detail)+shots.map(v=>[v.id,v.phase,v.fade,v.x,v.y,v.zoom].join('/')).join(';')+width+','+height
+ if(lastRendered===signature)return
+ lastRendered=signature
+ fallback.hidden=true
+ if(!best){glass.hidden=true;return}
+ let live=v=>!unavailable&&data.has(v.id)&&(v.id!==9||monitorReady)
+ if(!live(best)){
+  const src=artUrl(best.id)
+  if(fallback.getAttribute('src')!==src)fallback.src=src
+  fallback.hidden=false
+  fallback.className='f'+best.id
+  fallback.style.left=best.x*100+'%';fallback.style.top=best.y*100+'%'
+  fallback.style.opacity=best.fade;fallback.style.transform='translate(-50%,-50%) scale('+Math.min(1.45,best.zoom)+')'
+  glass.hidden=true;return
+ }
+ glass.hidden=false
+ const ratio=Math.min(Math.max(devicePixelRatio,1.25),portrait?2.1:1.65,2560/width,2304/height)
+ const w=Math.round(width*ratio),h=Math.round(height*ratio)
+ if(glass.width!==w||glass.height!==h){glass.width=w;glass.height=h;gl.viewport(0,0,w,h)}
+ gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ gl.uniform1f(U.aspect,w/h)
+ let drewModel=false
+ for(let v of shots){
+  if(!live(v)||v.fade<.001)continue
+  const composite=drewModel&&v.fade<1
+  if(composite){
+   // Save only the outgoing image during a crossfade. Unit 0 belongs to MeetRec.
+   gl.activeTexture(gl.TEXTURE1)
+   if(underlayWidth!==w||underlayHeight!==h){
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null)
+    underlayWidth=w;underlayHeight=h
+   }
+   gl.copyTexSubImage2D(gl.TEXTURE_2D,0,0,0,0,0,w,h)
+   gl.activeTexture(gl.TEXTURE0)
+  }
+  if(drewModel)gl.clear(gl.DEPTH_BUFFER_BIT)
+  gl.uniform1i(U.composite,composite?1:0)
+  const {vao,count}=data.get(v.id),[a,b,c,size,rate]=poses[v.id]
+  const p=v.phase,sign=v.id%2?1:-1
+  let extent=portrait?Math.min(w*(v.id===9?.84:.82),h*.415):Math.min(w*.485,h*(v.id===9?.96:.74))
+  if(v.id===8||v.id===5)extent*=.91
+  if(v.id===1||v.id===6)extent*=1.04
+  if(v.id===11)extent*=.91
+  if(v.id===9)extent*=.92
+  if(detail)extent=Math.min(w*.86,h*(v.id===9?1.09:.85))
+  const distance=11.5
+  const angleY=v.id===11?b-p*.93:b+sign*p*rate
+  gl.uniform4f(U.lens,2*v.x-1,1-2*v.y,distance*extent*v.zoom*2/(h*size),distance)
+  gl.uniform3f(U.angle,a+Math.sin(p*3.3)*.18,angleY,v.id===11?c+.048*p:c-sign*.23*p)
+  gl.uniform1f(U.spread,v.id===11?0:Math.min(1.15,Math.pow(Math.abs(p)*2,2.2)))
+  gl.uniform1f(U.gain,v.fade)
+  gl.uniform3fv(U.tint,v.tint)
+  gl.uniform1f(U.shaft,Math.sin(p*4.1)*1.28)
+  gl.bindVertexArray(vao)
+  gl.drawElements(gl.TRIANGLES,count,gl.UNSIGNED_INT,0)
+  drewModel=true
+ }
+}
+
+
+const gallery=el('works'),intro=el('intro'),nav=el('rail'),dialog=el('sheet'),article=$('article')
+let active=0,position=0,dest=0,glide=0
+const num=i=>String(i+1).padStart(2,'0')
+const mark=el('progress')
+const credits=[
+ ['About','Mangkorn.','I’m a software engineer in Bangkok. I studied Japanese in Japan, and now I take requests in Japanese, estimate them, then build them or brief the team in Thailand. AI agents do part of the work. I review it and decide what ships.'],
+ ['Contact','Let’s talk.','Have an engineering problem in mind?']
+]
+const scenes=[
+ [77,126,'The request','One brief.','A client sends a change in Japanese.'],
+ [174,205,'One brief','Four roles.','My agents route requests, build changes, check the work and handle quick edits.'],
+ [206,254,'01　Ryuest','Route the brief.','Translate the request and flag anything unclear.'],
+ [255,312,'02　Takumi','Build the change.','Make the first version on an isolated copy.'],
+ [313,364,'03　Kenshu','Check the result.','Compare the build against the original brief.'],
+ [365,410,'04　Hayate','Refine the details.','Handle small edits and check the differences.'],
+ [411,460,'My role','I decide what ships.','I review the evidence before anything goes live.']
+]
+const colors=[
+ ['070b11','629bda'],['0b090d','c8562c'],['0c0a08','d98a45'],['04090a','7fc4bd'],['10131a','99aed0'],['050b19','1e6ed5'],['19130e','e9ae63'],
+ ['101420','9baec4'],['080c12','4274ae'],['06141b','479ca4'],['16110c','d58d44'],
+ ['070e16','597fa5'],['0a0e21','5263b3'],['030913','436882'],['d9e1e8','f5fcff'],['e5e9ed','faffff']
+].map(pair=>pair.map(h=>h.match(/../g).map(v=>parseInt(v,16)/255)))
+const mix=(a,b,t)=>a+(b-a)*t
+const rgb=(color)=>'rgb('+color.map(x=>Math.round(x*255)).join(',')+')'
+const rightSide=n=>[5,6,9,10,14].includes(n)
+const copyDeck=deck.map(([id,title,kicker,copy,tone],i)=>{
+ if(id===9)copy='I built a Mac app that translates meetings live and turns the recording into notes and action items.'
+ if(id===10)copy='I built a drugstore finder for a brand’s online store. Its list grew from 61 locations to more than 300.'
+ if(id===0)copy='After the first request, I simplified the handoffs and gave the final decision back to a person.'
+ return [id,title,kicker,copy,tone]
+})
+const rides={1:{name:'truck',dir:'drive',go:'Drive it',title:'Night truck, drivable',leave:'Close the truck and go back to the work',pic:()=>'drive/poster'+tallPic()+'.jpg'},
+ 2:{name:'shop',dir:'shop',go:'Order a bowl',title:'Order twice, pay once: the noodle shop',leave:'Close the shop and go back to the work',pic:()=>'shop/pictures/s0.webp',
+  place:(W,H)=>{if(W<=820&&!(H<=500&&W>=560))H=Math.min(H*.6,W*1.06);const a=W/H,y=Math.min(.385+.05*Math.min(1,Math.max(0,1.4-a)),.655/a),x=y*a,w=W*.655/x,h=w*1320/1965;return[w+'px '+h+'px',(W/2-w/2-Math.min(.655-x,Math.max(0,.5-x))/x*W/2)+'px '+(H-h)+'px']}},
+ 3:{name:'leng',dir:'leng',go:'Check the note',title:'What did the note leave out? Leng on paper lanterns',leave:'Close Leng and go back to the work',pic:()=>'leng/room.webp'}}
+for(const i of RIDES){const e=document.querySelectorAll('.ridebg')[i-1];rides[i].el=e;rides[i].clip=e.firstElementChild}
+const panels=Array.from({length:N+2},(_,i)=>{
+ const row=document.createElement('div')
+ let [id,title,label,copy,tone]=i<N?copyDeck[i]:[11,credits[i-N][1],credits[i-N][0],credits[i-N][2],'#163766']
+ row.className='caption'+(rightSide(i)?' right':'')+(i===TEAM?' team':i===ABOUT?' light bio':i===END?' light finish':RIDES.includes(i)?' ride':'')
+ row.style.setProperty('--accent',tone)
+ row.setAttribute('inert','');row.hidden=true
+ row.innerHTML='<p class="kicker">'+(i<N?num(i)+' / '+N+'<span></span>':'')+label+'</p><h2>'+title+'</h2><p class="copy">'+copy+'</p>'+
+ (i===END?'<a href="mailto:chu.mangkorn@gmail.com">chu.mangkorn@gmail.com ↗</a>':RIDES.includes(i)?'<div class="pair"><button class="detail go" data-go="'+i+'">'+rides[i].go+' <span>→</span></button><button class="plain" id="case'+i+'">How it was made</button></div>':'<button class="detail" id="case'+i+'">'+(i===ABOUT?'View experience <span>↗</span>':'Read case study <span>↗</span>')+'</button>')
+ if(RIDES.includes(i)){row.querySelector('.go').onclick=()=>drive(i);row.querySelector('.plain').onclick=()=>readCase(i)}
+ else if(i<END)row.lastElementChild.onclick=()=>i===ABOUT?experience():readCase(i)
+ gallery.append(row);return row
+})
+let filmDetail=null
+function restore(){
+ if(filmDetail===null)return
+ filmDetail=null
+ if(glass.parentNode!==stage)stage.insertBefore(glass,fallback)
+ lastRendered='';lastGallery=-100;lastView=-1
+ draw(performance.now())
+}
+function closeDialog(){if(dialog.open)dialog.close();restore()}
+dialog.addEventListener('close',()=>{if(!dialog.open)restore()})
+function paintCase(){
+ if(filmDetail===null||!dialog.open)return
+ const id=deck[filmDetail][0],figure=article.querySelector('figure')
+ const t=rm.matches?.5:clamp(dialog.scrollTop/Math.max(1,dialog.scrollHeight-dialog.clientHeight))
+ const img=figure.querySelector('img')
+ if(id===0||!data.has(id)||unavailable||id===9&&!monitorReady){
+   img.hidden=false
+   if(glass.parentNode===figure)glass.hidden=true
+   img.style.transform=rm.matches?'none':'scale('+(1+.08*t)+')'
+   return
+ }
+ if(glass.parentNode!==figure)figure.appendChild(glass)
+ img.hidden=true
+ renderModels([{id,phase:(t-.5)*.72,zoom:1+.095*Math.sin(Math.PI*t),x:.5,y:.5,fade:1,tint:colors[filmDetail][1]}],true)
+}
+function openDialog(body){
+ article.innerHTML=body
+ if(!dialog.open)dialog.showModal()
+ dialog.scrollTop=0;el('close').focus({preventScroll:true})
+}
+function index(){
+ openDialog('<h2 id="dialogTitle">Selected work</h2>'+deck.map(([id,n,g],i)=>'<button class="indexRow"><span>'+num(i)+'</span><b>'+n+'</b><span class="kind">'+g+'</span>↗</button>').join(''))
+ Array.from(article.querySelectorAll('button')).forEach((b,i)=>b.onclick=()=>{closeDialog();goTo(i)})
+}
+function experience(){
+ const job=(when,who,what)=>'<li><span>'+when+'</span><div><h3>'+who+'</h3>'+what.map(x=>'<p>'+x+'</p>').join('')+'</div></li>'
+ const list=rows=>'<ul class="facts">'+rows.map(([a,b])=>'<li><span>'+a+'</span><p>'+b+'</p></li>').join('')+'</ul>'
+ openDialog('<h2 id="dialogTitle">Experience</h2><ol class="jobs">'+
+ job('Aug 2025 to now','Engineer (Japanese Speaking) · PIATEC (Thailand), Bangkok',['I take work through the full cycle, from the first Japanese message to the release and what happens after it.',
+  '<b>Scope.</b> Turn Japanese requests into requirements, open questions and acceptance criteria. Check feasibility in the real code.',
+  '<b>Estimate.</b> Bottom-up hours: low, likely and high cases for integrations, a timed trial for landing pages.',
+  '<b>Build.</b> Shopify, WordPress, EC-CUBE, landing pages, tracking and internal tools.',
+  '<b>Test.</b> End-to-end checks and visual comparison. A 102-case test plan for a subscription launch.',
+  '<b>Release.</b> Staging first, small pilots, checksum comparison and a rollback plan. A WordPress 5.8 upgrade with the site kept online.',
+  '<b>Respond.</b> Root-cause analysis, restore from backup, and prevention reports for clients in Japanese.',
+  '<b>Lead.</b> Brief designers and developers in Thailand, track hours and tickets, write handover guides.'])+
+ job('Work log','57 cases from April to December 2026',['Mostly for Japanese clients.',
+  '<b>Builds, 19.</b> Landing pages, WordPress and CMS sites, migrations, web apps, proposals.',
+  '<b>E-commerce, 13.</b> Shopify and EC-CUBE stores: themes, product data, shipping, checkout.',
+  '<b>Platform, security and incidents, 12.</b> Patches, upgrades, audits, contact-form monitoring, SEO recovery and incident response on live sites.',
+  '<b>Tracking and data, 8.</b> GA4 and tag manager audits, conversions lost or counted twice, lead routing.',
+  '<b>AI and automation, 5.</b> The agent team, design-file scripts, Sheets and Apps Script tools, an AI ops audit.'])+
+ job('2022 to 2025','Study in Japan',['Japanese language school from 2022 to 2024, then vocational college (senmon gakko) from 2024 to 2025.','<b>Side projects, 2025.</b> A LINE assistant that read text, images, audio, video and files with the Gemini API on Firebase Functions. A live crypto dashboard in Next.js and TypeScript on Binance WebSocket data. The code is on GitHub.'])+
+ job('Mar 2021 to Mar 2022','Full-stack Engineer (contract) · SAIJAI SOFT, Chiang Mai',['University research platform: Next.js, NestJS, Socket.IO, PostgreSQL.'])+
+ job('Mar 2020 to Nov 2020','Full-stack Engineer (contract) · TecTony',['Gold savings service on LINE: Vue 3, Node, Omise payments, MongoDB.'])+
+ job('Jun 2019 to Feb 2020','Software Engineer Intern · Honda Automobile (Thailand)',['Insurance management system in PHP and MySQL.'])+'</ol>'+
+ '<h3 class="part">Skills</h3>'+list([['Front end','React, Next.js, Vue, Tailwind CSS, Liquid'],['Back end','Node.js, Express, NestJS, PHP, Python, PostgreSQL, MongoDB'],['E-commerce and CMS','Shopify, WordPress, EC-CUBE'],['Servers','Apache, php-fpm, Docker, SSH, cron'],['Testing','Jest, Playwright'],['AI tooling','Claude Code, MCP, Agent workflows'],['Tracking','GTM, GA4'],['Apps','Swift, SwiftUI']])+
+ '<h3 class="part">Languages</h3>'+list([['Japanese','JLPT N3. I take client requests in Japanese chat every day and join a daily morning meeting in Japanese.'],['English','Working level. I write documentation, specs and code reviews in English.'],['Thai','Native.']])+
+ '<h3 class="part">Education</h3>'+list([['2024 to 2025','Vocational college (senmon gakko), Japan'],['2022 to 2024','Japanese language school, Japan'],['2015 to 2020','B.B.A. in Computer Information Systems, Faculty of Business Administration and Liberal Arts, Rajamangala University of Technology Lanna']])+
+ '<p class="take"><a class="detail" href="assets/mangkorn-chulaprungrueang-cv.pdf" download>Download CV <span>↓</span></a><a href="https://linkedin.com/in/chulaprungrueang-mangkorn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></p>')
+}
+function readCase(i){
+ const [id,n,g]=deck[i],c=cases[id]
+ const safe=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+ const result=id===0?'The first version worked on a live request. I now run a team of four agents, with a separate review step.':c.result
+ openDialog('<p class="kicker">'+num(i)+' / '+N+'<span></span>'+g+'</p><h2 id="dialogTitle">'+n+'</h2><div class="casebody"><figure style="--cast:'+deck[i][4]+'42"><img alt="" src="'+art[id]+'"></figure><div><p>'+safe(c.stack.join(' · '))+'</p><h3>The brief</h3><p>'+safe(c.problem)+'</p><h3>What I did</h3>'+c.did.map(x=>'<p>'+safe(x)+'</p>').join('')+'<h3>How I checked it</h3><p>'+safe(c.checked)+'</p><h3>Result</h3><p>'+safe(result)+'</p><button id="continue">Continue to '+(i<TEAM?deck[i+1][1]:'About')+' ↓</button></div></div>')
+ filmDetail=i;paintCase()
+ el('continue').onclick=()=>{closeDialog();goTo(i+1)}
+}
+dialog.addEventListener('scroll',paintCase,{passive:true})
+el('close').onclick=closeDialog
+el('browse').onclick=index
+el('next').onclick=()=>goTo(Math.min(END,active+1))
+el('home').onclick=el('return').onclick=()=>{endFilm();jump(0);if(still.naturalWidth)paint(0,still);el('home').focus({preventScroll:true});if(filmWanted())playFilm()}
+el('work').onclick=el('access').onclick=()=>goTo(0)
+el('about').onclick=()=>goTo(ABOUT)
+function goTo(j){
+ halt();endFilm()
+ const from=scrollY,y=max+j*step,dist=Math.abs(y-from)/step
+ const start=performance.now(),duration=rm.matches||dist>1.55?0:620
+ function motion(t){
+  const u=duration?ramp(0,duration,t-start):1
+  scrollTo(0,mix(from,y,u))
+  if(u<1)glide=requestAnimationFrame(motion)
+  else{glide=0;draw(t);(panels[j].querySelector('.pair button')||panels[j].lastElementChild).focus({preventScroll:true})}
+ }
+ glide=requestAnimationFrame(motion)
+}
+const tallRide=()=>stage.clientHeight>stage.clientWidth*1.02,shape=()=>tallRide()?'tall':'wide',tallPic=()=>innerHeight*4>innerWidth*5?'-tall':''
+function showRide(r,on,d,near){
+ const k=shape(),v=r.clip
+ if(near&&innerWidth&&v.dataset.on!==k){v.dataset.on=k;v.poster='assets/'+r.name+'-'+k+'.webp';if(!rm.matches&&!navigator.connection?.saveData)v.src='assets/'+r.name+'-'+k+'.mp4'}
+ if(on===1&&r.kept!==r.pic()){r.kept=r.pic();(r.img=new Image()).src=r.kept}   // the first picture of the real thing, there before it is asked for
+ r.el.hidden=on<=0
+ if(on<=0){if(!v.paused)v.pause();return}
+ r.el.style.opacity=on;v.style.transform=rm.matches?'none':'scale('+(1.02+.05*d*d+.03*d).toFixed(4)+')'
+ if(v.paused&&v.src&&!rm.matches&&!driving)v.play().catch(()=>{})
+}
+// the real thing: opened over the page, fetched only now, and taken away again when it is closed
+const cab=el('cab'),covered=()=>dialog.open||cab.open;let driving=false,from=0,opened=0
+function drive(i){
+ const r=rides[i];endFilm();driving=true;from=i;opened=performance.now();for(const k of RIDES)rides[k].clip.pause()
+ const f=document.createElement('iframe');f.title=r.title;f.allow='autoplay; fullscreen';f.src=r.dir+'/'+(location.protocol==='file:'?r.dir:'index')+'.html'
+ el('leave').hidden=false;late.hidden=true;cab.setAttribute('aria-label',r.title);el('leave').setAttribute('aria-label',r.leave);cab.style.backgroundImage='url('+r.pic()+')';{const b=r.place?.(innerWidth,innerHeight);cab.style.backgroundSize=b?b[0]:'cover';cab.style.backgroundPosition=b?b[1]:'center'}cab.append(f);cab.showModal();cab.focus();if(r.name!=='truck'){f.style.visibility='hidden';slow=setTimeout(()=>late.hidden=false,r.name==='leng'?3000:9000)}else f.onload=()=>f.focus()
+}
+const late=el('late');let slow=0   // the shop and Leng stay hidden until they say they are ready: until then its picture is here, and Escape still belongs to the page
+function leave(){if(cab.open)cab.close()}
+cab.addEventListener('close',()=>{clearTimeout(slow);cab.querySelector('iframe')?.remove();driving=false;lastView=-1;draw(performance.now());panels[from].querySelector('.go').focus({preventScroll:true})})
+el('leave').onclick=leave
+addEventListener('load',()=>setTimeout(()=>{for(const i of RIDES)(rides[i].still=new Image()).src='assets/'+rides[i].name+'-'+shape()+'.webp'},1500))
+addEventListener('message',e=>{if(e.source!==cab.querySelector('iframe')?.contentWindow)return;if(/^(shop|leng)-ready$/.test(e.data)){const f=cab.querySelector('iframe');clearTimeout(slow);late.hidden=true;f.style.visibility='';if(rides[from].name==='leng'&&!rm.matches)f.animate([{opacity:0},{opacity:1}],{duration:350,delay:Math.max(0,opened+380-performance.now()),fill:'backwards'});f.focus();el('leave').hidden=true}else if(/^leave-(truck|shop|leng)$/.test(e.data))leave()})   // the shop and Leng bring their own button
+function weight(t,a,b,c,d){return ramp(a,b,t)*(1-ramp(c,d,t))}
+function exhibit(x){
+ const compact=stage.clientHeight>stage.clientWidth*1.02
+ const less=rm.matches
+ const dx=less?Math.round(x):x
+ const j=Math.max(0,Math.min(END,Math.round(x)))
+ const pre=x<-.485
+ const title=less?+(x>=-1.19&&x<-.5):weight(x,-1.18,-1.03,-.84,-.56)
+ el('titlecard').style.opacity=title
+ el('titlecard').style.transform=less?'none':'scale('+(1+(x+.9)*.26)+')'
+ const start=less?+(x>=-1.19):ramp(-1.36,-1.27,x)
+ const team=less?+(j===TEAM):weight(x,TEAM-.73,TEAM-.34,TEAM+.26,TEAM+.72)
+ for(const i of RIDES)showRide(rides[i],less?+(j===i):weight(x,i-.5,i-.3,i+(i<3?.70:.24),i+(i<3?.72:.44)),x-i,x>i-1.6&&x<i+1.2)
+ if(team>0&&!(painted>=410&&painted<484)){el('standIn').src||=art[0];el('standIn').hidden=false}else el('standIn').hidden=true
+ const j0=Math.min(ABOUT,Math.max(0,Math.floor(dx)))
+ const amt=ramp(.16,.84,dx-j0)
+ const [base,tone]=colors[j0].map((a,n)=>a.map((c,k)=>mix(c,colors[j0+1][n][k],amt)))
+ const lit=dx>=TEAM+.54
+ stage.classList.toggle('day',lit)
+ el('studio').style.opacity=start*(1-team)
+ el('studio').classList.toggle('bright',lit)
+ el('studio').style.setProperty('--bg',rgb(base))
+ el('studio').style.setProperty('--tint',rgb(tone))
+ el('veil').style.opacity=team
+ el('spark').style.setProperty('--iris',(x<-1?mix(200,0,ramp(-1.33,-1.06,x)):200)+'%')
+ el('spark').style.opacity=less?0:Math.max(weight(x,-1.5,-1.37,-1.17,-1.05)*mix(.84,.95,ramp(-1.40,-1.34,x)),weight(x,TEAM+.22,TEAM+.54,TEAM+.55,TEAM+.85)*.86)
+ const pan=i=>compact?.5:rightSide(i)?.277:.718
+ const center=mix(pan(j0),pan(j0+1),amt)
+ const offset='translateX('+((center-.5)*100)+'%)'
+ for(let key of ['pool','sky','shadow'])el(key).style.transform=offset
+ el('shadow').style.opacity=less?1:1-.87*ramp(.17,.5,Math.abs(x-j))
+ if(x>-.89){
+  for(let k of [j,j+1,j-1]){
+   if(k>=0&&k<=END)need(k>=N?11:deck[k][0])
+  }
+ }
+ const shots=[]
+ for(let i=0;i<=END;i++){
+  const row=panels[i],d=dx-i,abs=Math.abs(d)
+  const end=i>=N,side=rightSide(i)?-1:1
+  if(abs>.76){if(!row.hidden){row.hidden=true;row.inert=true}continue}
+  const id=i<N?deck[i][0]:11
+  const into=ramp(-.67,-.155,d),out=ramp(.19,.625,d)
+  const phase=d*.63+(into-1+out)*.19
+  const panX=pan(i)
+  const presence=less?1:weight(d,-.69,-.46,.35,.59)
+  if(id!==0&&!LIVE(id)&&!end&&presence>0){
+   const y=compact?.285:.495
+   const zoom=(1+.135*d)+(i===0?1.65:-.40)*(1-into)+1.19*out
+   shots.push({id,phase,fade:presence,x:panX+side*((compact?.74:.56)*out-(compact?.44:(i&&rightSide(i-1)!==rightSide(i)?-.06:.29))*(1-into)),y:y+(1-into)*.06-out*.085,zoom,tint:colors[i][1]})
+  }
+  const show=less?1:weight(d,-.46,-.15,.175,.45)
+  row.inert=show<.38||i!==j
+  row.hidden=show<.001
+  if(!row.hidden){
+   row.style.opacity=show
+   const t=less?0:Math.sign(-d)*ramp(.13,.46,abs)
+   for(let k=0;k<4;k++){
+    const part=row.children[k]
+    part.style.transform=t?'translateY('+t*(22+12*k)+'px)':'none'
+    part.style.opacity=less?1:weight(d,-.46+k*.022,-.20+k*.022,.18-k*.012,.45-k*.012)
+   }
+  }
+ }
+ if(dx>TEAM+.42){
+  const s=ramp(TEAM+.44,TEAM+.87,dx),turn=ramp(ABOUT+.25,ABOUT+.75,dx)
+  shots.push({id:11,x:mix(pan(ABOUT),pan(END),turn),y:(compact?.275:.49)-.06*(1-s),zoom:1+1.55*(1-s)+.18*Math.sin(turn*Math.PI),phase:less?0:(dx-ABOUT)*.85-(1-s)*.61,tint:[.69,.84,1],fade:s})
+ }
+ if(x>-.72||!glass.hidden||!fallback.hidden)renderModels(shots)
+ if(active!==j||el('next').textContent===''){
+  active=j
+  el('next').textContent=(j<TEAM?deck[j+1][1]:j===TEAM?'About':'Contact')+' ↓'
+ }
+ nav.hidden=pre||j>TEAM
+ el('endNav').hidden=j<ABOUT
+ lastGallery=x
+}
+function draw(t){
+ token=0
+ const v=clamp(scrollY/max)*563
+ const x=Math.max(-3,Math.min(END,(scrollY-max)/step))
+ const less=rm.matches
+ const flying=tour.phase==='flight'||tour.phase==='reading'
+ if(v>0&&!flying){
+   if((opening||tour.heroHold)&&painted>0&&v<painted&&!less){carry=painted-v;anchor=v}
+   tour.heroHold=false
+ }
+ if(tour.holdY>=0&&Math.abs(scrollY-tour.holdY)>.1)tour.holdY=-1
+ pager.place=placeOf(scrollY)
+ if(v===0||v>=52||less)carry=0
+ const second=x>=TEAM-.85&&x<TEAM+.82
+ flow=second?mix(414,477,clamp((x-TEAM+.8)/1.42)):v
+ let i=Math.min(484,Math.round(flow))
+ if(less)i=second?427:v<100?0:v<174?122:v<206?190:v<254?215:v<313?285:v<365?340:v<411?391:445
+ if(carry&&i<52)i=Math.round(v+carry*Math.min(1,v/anchor)*(1-ramp(anchor,52,v)))
+ if(i!==desired)dir=Math.sign(i-desired)
+ desired=i
+ if(!opening&&!flying&&!(film.on&&film.rolling)&&!tour.heroHold&&tour.holdY<0&&(v<484||second))show(i)
+ if(v>=484&&!second)flow=563
+ if(!el('standIn').hidden&&painted>=410&&painted<484)el('standIn').hidden=true
+ if(lastView===scrollY&&!dirty&&lastGallery!==-100)return
+ lastView=scrollY
+ const frame=Math.round(v)
+ position=x
+ if(v>=393||lastGallery!==-3)exhibit(x)
+ if(v<465)stage.classList.toggle('day',frame<64)
+ el('shade').style.opacity=second?1:ramp(50,79,v)
+ intro.style.opacity=less?+(v<28):1-ramp(12,18.5,v)
+ intro.inert=frame>=20
+ intro.style.translate=less?'none':'0 '+(-22*1.4*ramp(6,26,v)).toFixed(2)+'px'
+ const current=flying&&v<174&&!film.brief?null:scenes.find(c=>v>=c[0]&&v<=c[1])
+ const groupShot=v>=174&&v<=205
+ stage.classList.toggle('ensemble',groupShot)
+ stage.classList.toggle('aside',v>=313&&v<=364)
+ const sub=el('chapter')
+ if(current){
+  let [a,b,k,title,line]=current
+  if(sub.firstElementChild.textContent!==k){sub.firstElementChild.textContent=k;sub.children[1].textContent=title;sub.lastElementChild.textContent=line}
+  const quick=film.on||film.state==='paused'&&Math.abs(scrollY-film.y)<2
+  sub.style.opacity=less?1:quick?film.words*weight(v,a,a+5,b-(a===174?2:4),b):weight(v,a,a+7,b-7,b)
+  sub.style.transform=less?'none':'translateY('+(20*(1-ramp(a,a+9,v))-16*ramp(b-7,b,v))+'px)'
+ }else sub.style.opacity=0
+ el('down').hidden=frame>=17&&!groupShot
+ el('down').style.opacity=groupShot?(less?1:weight(v,178,188,197,204)):1-ramp(11,17,v)
+ el('down').inert=groupShot&&(v<181||v>202)
+ const cta=groupShot?' Meet the agents':' Scroll to explore'
+ if(el('down').lastChild.nodeValue!==cta)el('down').lastChild.nodeValue=cta
+ mark.style.transform='scaleX('+clamp(scrollY/(max+END*step))+')'
+ if(v>340&&v<466)need(9)
+ if(dialog.open)paintCase()
+}
+function layout(){
+ if(film.on){
+  if(!rm.matches&&tour.stageWidth===stage.clientWidth&&tour.stageHeight===stage.clientHeight)return
+  pauseFilm();resumeSoon(500)
+ }
+ tour.stageWidth=stage.clientWidth;tour.stageHeight=stage.clientHeight
+ if(!still.src.endsWith(poster()))still.src=poster()
+ if(hiRes()!==high){halt();source()}
+ const old=max,oldStep=step,y=scrollY
+ const total=Math.max(1,document.documentElement.scrollHeight-innerHeight)
+ max=total*11.3/31.55;step=total*1.35/31.55
+ if(old>1&&Math.abs(max-old)>.5){scrollTo(0,pixelOf(pager.place??placeOf(y)));film.y=scrollY;if(!film.on)settleSoon()}
+ const ratio=Math.min(devicePixelRatio,3840/stage.clientWidth,3840/stage.clientHeight)
+ const w=Math.round(stage.clientWidth*ratio),h=Math.round(stage.clientHeight*ratio)
+ if(canvas.width!==w||canvas.height!==h){tour.holdY=-1;tour.heroHold=false;canvas.width=w;canvas.height=h;dirty=true}
+ lastView=-1;invalidate()
+}
+
+
+function halt(){stalled=0;cancelAnimationFrame(glide);glide=0;pager.to=null;playing=false;movie.pause();request()}
+function jump(n){halt();position=dest=0;flow=n;scrollTo(0,max*n/563);request()}
+function warm(){
+ if(!endedIntro||rm.matches||navigator.connection?.saveData||flow>=484)return
+ boot()
+ if(mode==='native'&&!streaming){streaming=true;movie.preload='auto';movie.load()}
+}
+window.addEventListener('touchmove',warm,{passive:true})
+window.addEventListener('scroll',()=>{
+ if(playing)return
+ if(token)cancelAnimationFrame(token)
+ draw(performance.now())
+},{passive:true});window.addEventListener('resize',layout);rm.addEventListener('change',()=>{endFilm();layout()})
+// One visit, one opening. The actual scroll position is the source of truth
+// for the rest of the page, including when the viewer takes over halfway.
+let opening=false,endedIntro=false,carry=0,anchor=0
+const tour={phase:'waiting',started:false,holdY:-1,heroHold:false,choice:innerWidth<=740?'small':high?'large':'wide'}
+// One clip from the logo to the first project. It only supplies the picture: the
+// page sits at the real scroll position. It plays by itself. One flick runs it on
+// to the next chapter or back to the one before, and it plays on from there. A
+// stray click or key does nothing. Reaching the projects, the menu or Escape ends it.
+// Without the decoder the page scrolls normally and the film resumes after a pause.
+const film={on:false,over:false,clip:null,reel:null,raf:0,again:0,finger:false,y:0,last:-1,at:0,clock:0,stall:0,time:0,rate:1,hurry:-1,rolling:false,buffering:false,trip:null,words:1,
+ push:0,brief:false,total:1337,
+ // logo, tunnel and group shot: [seconds, source frame, source frames per second].
+ // It starts already moving and only goes forward; slow parts keep a steady speed on screen.
+ flight:[[0,0,13.333],[0.25,2.154,6.24],[0.5,3.546,5.148],[0.75,4.76,4.537],[1,5.819,3.954],[1.25,6.757,3.568],[1.5,7.64,3.586],[1.75,8.544,3.59],[2,9.431,3.515],[2.25,10.305,3.515],[2.5,11.198,3.593],[2.75,12.087,3.508],[3,12.937,3.303],[3.95,50,62],[4.85,105,60],[5.95,170,55],[6.75,190,4.086],[7,191.001,3.923],[7.25,192.023,4.259],[7.5,193.065,4.108],[7.75,194.139,4.457],[8,195.256,4.564],[8.25,196.454,4.903],[8.5,197.705,5.275],[8.75,199.095,5.834],[9,200.691,6.853],[9.25,202.609,8.609],[9.5,205.302,13.969],[9.55,206,13.969]],
+ // the shots that follow: [first clip frame, frames, first and last source frame]
+ shots:[[561,142,207,254],[691,172,255,312],[851,154,313,364],[993,136,365,410],[1117,220,411,484]],
+ // after the last picture: [seconds, position, speed]
+ coda:[[0,484,20],[.45,493,17],[1.5,507.5,17],[2.3,529,33],[3.45,563,0]]}
+function setPhase(s){tour.phase=s;stage.dataset.opening=s}
+function filmState(s){film.state=s;stage.dataset.film=s}
+function filmWanted(){return !rm.matches&&!document.hidden&&!navigator.connection?.saveData}
+function along(p,t){
+ let i=1
+ while(i<p.length-1&&t>p[i][0])i++
+ const [a,v0,m0]=p[i-1],[b,v1,m1]=p[i],h=b-a,u=clamp((t-a)/h),q=u*u,w=q*u
+ return (2*w-3*q+1)*v0+(w-2*q+u)*h*m0+(3*q-2*w)*v1+(w-q)*h*m1
+}
+function filmPos(k){
+ let i=film.shots.length-1
+ while(i>=0&&k<film.shots[i][0]+6)i--
+ if(i<0)return Math.min(205.99,along(film.flight,k/60))
+ const [from,n,a,b]=film.shots[i]
+ return mix(a,b,clamp((k-from)/(n-1)))
+}
+// first clip frame at or after a scroll position; the film only moves forward
+function filmAt(v){
+ let a=0,b=film.total-1
+ while(a<b){const m=a+b>>1;filmPos(m)<v?a=m+1:b=m}
+ return a
+}
+const filmV=()=>scrollY/max*563
+// Preferred path: decode the clip here and hand over one picture per screen
+// refresh. A <video> element runs on its own clock and can drop frames against
+// the display, so it is only the fallback.
+function reelLocal(url){
+ return reelLocal[url]||=new Promise((ok,no)=>{
+  const s=document.createElement('script');s.src=url+'.js';s.onerror=no
+  s.onload=()=>{
+   try{
+    const {info,parts}=window.reelFile;delete window.reelFile;s.remove()
+    const bytes=new Uint8Array(info.size);let at=0
+    for(const p of parts){const b=Uint8Array.fromBase64?Uint8Array.fromBase64(p):Uint8Array.from(atob(p),x=>x.charCodeAt(0));bytes.set(b,at);at+=b.length}
+    if(at!==info.size)throw Error('size')
+    ok({info,bytes})
+   }catch(e){no(e)}
+  }
+  document.head.append(s)
+ })
+}
+function openReel(fromK=0){
+ if(!window.VideoDecoder||film.noReel)return false
+ const local=location.protocol==='file:'
+ if(local&&reelLocal.failed)return false
+ const r=film.reel={abort:new AbortController(),bytes:null,lo:0,have:0,info:null,next:0,ends:[],tags:[],fed:0,pool:new Map(),codec:null}
+ const url='assets/reel-'+tour.choice,live=()=>film.reel===r
+ r.bad=()=>{if(!live())return;film.noReel=true;closeReel();if(!film.on)return;film.trip=null;film.rolling=film.buffering=false;film.stall=0;openVideo()}
+ if(local){
+  reelLocal(url).then(({info,bytes})=>{
+   if(!live())return
+   let at=info.start
+   r.ends=info.sizes.map(n=>at+=n);r.bytes=bytes;r.lo=0;r.have=bytes.length;r.since=performance.now();r.info=info
+  }).catch(()=>{reelLocal.failed=true;r.bad()})
+  return true
+ }
+ const get=(u,range)=>fetch(u,{signal:r.abort.signal,headers:range?{Range:range}:{}}).then(a=>{if(!a.ok)throw Error(a.status);return a})
+ const index=get(url+'.json').then(a=>a.json()),first=fromK?null:get(url+'.mp4')
+ first?.catch(()=>{})
+ index.then(async info=>{
+  let at=info.start
+  const ends=info.sizes.map(n=>at+=n),key=info.keys.filter(k=>k<=fromK).at(-1),from=fromK?ends[key]-info.sizes[key]:0
+  const res=await(first||get(url+'.mp4','bytes='+from+'-'))
+  if(!live())return
+  r.ends=ends;r.bytes=new Uint8Array(info.size);r.lo=r.have=res.status===206?from:0;r.info=info
+  r.since=performance.now()
+  const reader=res.body.getReader()
+  for(;;){
+   const {value,done}=await reader.read()
+   if(!live()){reader.cancel().catch(()=>{});return}
+   if(done)break
+   if(r.have+value.length>info.size)throw Error('size')
+   r.bytes.set(value,r.have);r.have+=value.length
+  }
+  if(r.have!==info.size)throw Error('size')
+ }).catch(r.bad)
+ return true
+}
+function parkReel(r){
+ if(r.codec&&r.codec.state!=='closed')r.codec.close()
+ r.codec=null
+ r.tags=[];emptyPool(r)
+}
+function emptyPool(r){
+ for(const f of r.pool.values())f.close()
+ r.pool.clear()
+}
+function closeReel(){
+ const r=film.reel;film.reel=null
+ if(!r)return
+ r.abort.abort();parkReel(r)
+}
+function openCodec(r){
+ const {info}=r,codec=r.codec=new VideoDecoder({output:f=>{
+  const tag=r.codec===codec?r.tags.shift():null
+  if(film.reel!==r||!tag?.keep||!film.trip&&tag.k<=film.last)f.close()
+  else{r.pool.get(tag.k)?.close();r.pool.set(tag.k,f)}
+ },error:()=>{if(r.codec===codec)r.bad()}})
+ r.tags=[]
+ codec.configure({codec:info.codec,description:Uint8Array.from(atob(info.header),x=>x.charCodeAt(0)),optimizeForLatency:true})
+}
+// Pictures leave the decoder in the order they went in, so a list alongside says
+// which is which. Their own clock only counts up: some browsers stall if it turns back.
+function decodeAt(r,k,keep){
+ r.tags.push({k,keep})
+ r.codec.decode(new EncodedVideoChunk({type:r.keySet.has(k)?'key':'delta',timestamp:Math.round(r.fed++*1e6/60),data:r.bytes.subarray(r.ends[k]-r.info.sizes[k],r.ends[k])}))
+}
+const groupOf=(r,k)=>{let a=0,b=r.info.keys.length-1;while(a<b){const m=a+b+1>>1;r.info.keys[m]<=k?a=m:b=m-1}return a}
+// Decoding can only begin at a key picture, so step back to the one before.
+function cueReel(r){
+ r.keySet||=new Set(r.info.keys)
+ r.next=r.info.keys[groupOf(r,film.last+1)];openCodec(r)
+}
+function feedReel(r){
+ const {sizes}=r.info,limit=Math.min(sizes.length,film.last+15+Math.round(film.rate*4))
+ while(r.next<limit&&r.ends[r.next]<=r.have)decodeAt(r,r.next++,true)
+}
+
+// Chapters, as clip pictures: logo, group, the four agents, the last shot, first project.
+// After the last picture the same line runs on through the title for CODA steps.
+const CODA=90,DOOR=181,marks=[0,405,569,699,859,1001,1125,film.total-1+CODA]
+const lineV=k=>k<film.total?filmPos(k):484+(k-film.total+1)*79/CODA
+const lineK=v=>v<=484?filmAt(v):film.total-1+(v-484)*CODA/79
+const chapterAt=k=>{let i=marks.length-1;while(i&&marks[i]>k+4)i--;return i}
+function hasPictures(a,b){
+ const r=film.reel
+ if(!r?.info)return false
+ const last=film.total-1,key=r.info.keys[groupOf(r,Math.min(a,last))]
+ return r.ends[key]-r.info.sizes[key]>=r.lo&&r.ends[Math.min(last,b+15)]<=r.have
+}
+// Where a flick leads from here, or null if the film cannot take it.
+function nextStop(dir){
+ if(!filmWanted()||film.on&&!film.rolling)return null
+ const k=lineK(filmV()),to=Math.max(0,Math.min(marks.length-1,(film.trip?film.trip.to:chapterAt(k))+dir))
+ if(film.clip)return film.on||film.clip.readyState>=2?to:null
+ return hasPictures(Math.min(k,marks[to]),Math.max(k,marks[to]))?to:null
+}
+function flyTo(to){
+ const r=film.reel,k0=Math.round(lineK(filmV())),k1=marks[to],d=k1-k0,dir=Math.sign(d)||1,last=film.total-1
+ if(film.trip?.to===to){if(to===marks.length-1)film.trip.more++;return}
+ if(Math.abs(d)<6)return
+ halt();clearTimeout(film.again)
+ let n=Math.round(60*Math.min(1.6,.6+Math.abs(d)/420))
+ if(d>0)n=Math.min(n,d)
+ const pace=d/n
+ // Leaves at once, and arrives at film speed going on or at rest going back.
+ const m0=dir>0?Math.max(Math.min(1,pace),pace*.65):pace*.65,m1=dir>0&&to<marks.length-1?1:0,line=[]
+ let at=k0
+ let legs=[[n,k0,k1,m0,m1]]
+ if(to===1&&dir>0&&k0<DOOR){const a=Math.round(5+(DOOR-k0)/16);legs=[[a,k0,DOOR,(DOOR-k0)/a*.8,2.4],[77,DOOR,350,2.4,1.1],[44,350,k1,1.1,1]]}
+ else if(to===1&&dir>0)n=Math.max(12,Math.min(d,Math.round(d/2.15))),legs=[[n,k0,k1,Math.min(2.4,d/n),1]]
+ else if(to===0&&k0>DOOR+20){
+  // The group hardly moves while it stands, so leave it quickly.
+  const g=Math.min(k0,392),a=Math.max(24,Math.round((g-DOOR)/2.4));legs=[[a,g,DOOR,-2,-3],[34,DOOR,0,-3,0]]
+  if(k0>g){const q=Math.round(4+(k0-g)/14);legs.unshift([q,k0,g,(g-k0)/q*.9,-2])}
+ }
+ for(const [n,k0,k1,m0,m1] of legs)for(let i=1;i<=n;i++){const u=i/n,q=u*u,w=q*u,k=Math.round((2*w-3*q+1)*k0+(w-2*q+u)*n*m0+(3*q-2*w)*k1+(w-q)*n*m1);at=dir>0?Math.min(k1,Math.max(at,k)):Math.max(k1,Math.min(at,k));line.push(at)}
+ const end=Math.min(k1,last),first=Math.min(k0,last)
+ if(film.clip){
+  // The clip is pointed at each picture of the line in turn. Playing it faster showed only every other one.
+  film.trip={to,dir,line,more:0,time:0,end};film.stall=film.at=0;film.hurry=-1;film.y=scrollY
+  film.last=dir>0?first-1:first+1;film.clip.pause();flightOn()
+  return
+ }
+ r.keySet||=new Set(r.info.keys)
+ if(!r.codec)openCodec(r);else for(const t of r.tags)t.keep=false
+ emptyPool(r)
+ film.trip={to,dir,line,more:0,shown:-1,i:-1,time:-.75,end,need:new Set(line),g:groupOf(r,first),stop:groupOf(r,end)}
+ film.trip.tail=(r.info.keys[film.trip.stop+1]??film.total)-1
+ film.stall=film.at=0;film.hurry=-1;film.buffering=false;film.y=scrollY
+ flightOn()
+}
+function flightOn(){
+ if(!film.on){film.over=false;film.on=film.rolling=true;film.clock=0;filmState('on');film.raf=requestAnimationFrame(watchFilm)}
+}
+// The same flight on a <video>. A picture counts when the browser has shown it.
+function clipOn(dt){
+ const c=film.clip,trip=film.trip,{line}=trip
+ if(!c.requestVideoFrameCallback&&!c.seeking&&c.readyState>=2){filmFrame(Math.floor(c.currentTime*60+.01));if(film.trip!==trip)return}
+ // A picture that is slow to come is waited for, not jumped over.
+ trip.late=c.seeking?(trip.late||0)+dt:0
+ if(trip.late<50)trip.time+=dt*.06
+ let i=Math.min(Math.floor(trip.time),line.length-1)
+ const last=film.total-1
+ if(line[i]>=last&&line.at(-1)>last){
+  // Past the last picture the page runs on through the title, once the clip has got there.
+  if(film.last<last-3){trip.time=Math.min(trip.time,i);if(!c.seeking)c.currentTime=(last+.2)/60;return}
+  film.stall=0;showAt(last,lineV(line[i]))
+  if(film.trip===trip&&i===line.length-1){endFilm('done');if(trip.more)slide(trip.more)}
+  return
+ }
+ if(line[i]>last){
+  film.stall=0;showAt(last,lineV(line[i]))
+  if(!c.seeking&&trip.asked!==last){trip.asked=last;c.currentTime=(last+.2)/60}
+  return
+ }
+ if(!c.seeking&&line[i]!==trip.asked){trip.asked=line[i];c.currentTime=(line[i]+.2)/60}
+}
+function clipFrame(k,c){
+ const trip=film.trip,{dir,end}=trip
+ if(dir>0?k<=film.last:k>=film.last)return
+ film.stall=0
+ const at=dir>0?Math.min(k,film.total-1):Math.max(k,end)
+ showAt(at,filmPos(at),c)
+ if(film.trip!==trip||trip.to===marks.length-1||(dir>0?k<end:k>end))return
+ film.trip=null;film.rate=dir>0?1:.15;c.playbackRate=film.rate
+ c.play().catch(()=>endFilm('blocked'))
+}
+function flyOn(dt){
+ if(film.clip){clipOn(dt);return}
+ const r=film.reel,trip=film.trip,{line,need,dir}=trip,{keys,sizes}=r.info,last=film.total-1
+ if(r.codec.state!=='configured')return
+ const soon=Math.min(last,line[Math.min(line.length-1,trip.i+22)])
+ while(trip.g!==trip.stop+dir){
+  const a=keys[trip.g],b=(keys[trip.g+1]??sizes.length)-1
+  if(dir>0?a>soon:b<soon)break
+  for(let k=a;k<=b;k++)decodeAt(r,k,need.has(k)||trip.g===trip.stop&&k>=trip.end)
+  r.next=b+1;trip.g+=dir
+ }
+ trip.time+=dt*.06
+ let i=Math.min(Math.floor(trip.time),line.length-1)
+ if(i<=trip.i)return
+ // A repeated number is the picture already on screen, not one to wait for.
+ const there=j=>line[j]>last||line[j]===trip.shown||r.pool.has(line[j])
+ while(i>trip.i&&!there(i))i--
+ // Nothing left in the decoder: that picture is not coming, so take the next one.
+ if(i<=trip.i&&!r.tags.length&&trip.i>=0)for(let j=trip.i+1;j<line.length&&j<trip.i+20;j++)if(there(j)){i=j;break}
+ if(i<=trip.i){trip.time=trip.i+.25;return}
+ if(trip.time-i>2)trip.time=i+.25
+ trip.i=i;film.stall=0
+ const k=line[i],pic=r.pool.get(k)
+ trip.shown=k
+ showAt(Math.min(k,last),lineV(k),pic)
+ if(film.trip!==trip)return
+ for(const [n,f] of r.pool)if(dir>0?n<=k:n>=k&&n>trip.tail){r.pool.delete(n);f.close()}
+ if(i<line.length-1)return
+ film.trip=null
+ if(trip.to===marks.length-1){endFilm('done');if(trip.more)slide(trip.more);return}
+ r.pool.get(trip.end)?.close();r.pool.delete(trip.end)
+ film.last=trip.end;film.time=trip.end+.25;film.rate=dir>0?1:.15
+}
+function turnReel(dt){
+ const r=film.reel,next=film.last+1
+ if(!r.info)return
+ if(!r.codec)cueReel(r)
+ if(r.codec.state!=='configured')return
+ feedReel(r)
+ if(!film.rolling){
+  if(!r.pool.has(next)||!r.pool.has(Math.min(film.total-1,next+3))||!enough()||!still.complete)return
+  film.rolling=true;film.time=next+.25
+ }else if(film.buffering){
+  if(ahead()<1.5||!r.pool.has(next))return
+  film.buffering=false;film.time=next+.25
+ }else film.time+=dt*.06*film.rate
+ let goal=Math.floor(film.time)
+ if(goal<=film.last)return
+ // After a hiccup carry on from the next pictures instead of jumping ahead.
+ goal=Math.min(goal,film.last+Math.max(2,Math.ceil(film.rate)),film.total-1)
+ while(goal>film.last&&!r.pool.has(goal))goal--
+ if(goal<=film.last){film.time=next-.75;film.buffering=ahead()<.1;return}
+ if(film.time-goal>1.5)film.time=goal+.25
+ const f=r.pool.get(goal);filmFrame(goal,f)
+ for(const [k,g] of r.pool)if(k<=goal){r.pool.delete(k);g.close()}
+}
+// Enough in hand to start: two seconds, or less when it arrives well faster than it plays.
+function enough(){
+ const r=film.reel,have=ahead()
+ if(have>=2.2)return true
+ if(!r?.info||have<.9)return false
+ const rate=(r.have-r.lo)/Math.max(80,performance.now()-r.since)
+ return rate*1000>r.info.size/(film.total/60)*1.6
+}
+function ahead(){
+ const r=film.reel,from=Math.max(0,film.last)
+ if(r){
+  if(!r.info)return 0
+  if(r.have===r.info.size)return 99
+  let i=from
+  while(i<r.ends.length&&r.ends[i]<=r.have)i++
+  return (i-from)/60
+ }
+ const c=film.clip
+ if(!c)return 0
+ for(let i=0;i<c.buffered.length;i++)if(c.buffered.start(i)<=c.currentTime+.05&&c.buffered.end(i)>=c.currentTime)
+  return c.buffered.end(i)>=c.duration-.1?99:c.buffered.end(i)-c.currentTime
+ return 0
+}
+function openVideo(){
+ const c=film.clip=document.createElement('video')
+ c.muted=c.defaultMuted=true;c.playsInline=true;c.preload='auto'
+ c.onerror=()=>{if(film.clip===c)endFilm('still')}
+ c.onloadedmetadata=()=>{if(film.last>=0)c.currentTime=(film.last+1.2)/60}
+ if(c.requestVideoFrameCallback){
+  const onFrame=(_,m)=>{if(film.clip!==c)return;filmFrame(Math.round(m.mediaTime*60));if(film.clip===c)c.requestVideoFrameCallback(onFrame)}
+  c.requestVideoFrameCallback(onFrame)
+ }
+ c.src='assets/reel-'+tour.choice+'.mp4';c.load()
+}
+// Once it has all arrived the clip stays, so going back needs no loading.
+function dropFilm(reason){
+ const r=film.reel
+ if(r){if(r.info&&r.lo===0&&r.have===r.info.size)parkReel(r);else closeReel()}
+ const c=film.clip
+ if(!c)return
+ c.pause()
+ if(c.error||reason==='still'){film.clip=null;c.removeAttribute('src');c.load()}
+}
+function endLogo(){
+ if(endedIntro)return
+ endedIntro=true;opening=false;canvas.style.opacity='1'
+}
+// Leave the last picture on screen until the scrubbing film has its own.
+function freeze(){
+ const moving=film.on&&film.last>=0
+ film.on=film.rolling=film.buffering=false;film.hurry=-1;film.trip=null;film.words=1;cancelAnimationFrame(film.raf)
+ if(moving&&painted<484){
+  tour.holdY=film.y;painted=Math.round(painted);desired=painted
+  if(desired>0){boot();if(mode==='codec')pull(chunkOf(desired))}
+ }
+ film.clip?.pause()
+ if(film.reel)parkReel(film.reel)
+}
+function pauseFilm(){
+ if(!film.on)return
+ freeze();endLogo();setPhase('manual');filmState('paused');request()
+}
+function endFilm(reason='stopped'){
+ clearTimeout(film.again)
+ if(film.over)return
+ film.over=true
+ if(film.on)freeze()
+ film.y=scrollY
+ dropFilm(reason);endLogo()
+ if(tour.phase!=='landed')setPhase(reason==='still'?'still':'manual')
+ filmState(reason);request()
+}
+function resumeSoon(wait=1500){
+ clearTimeout(film.again)
+ if(!film.over&&tour.started)film.again=setTimeout(resumeFilm,wait)
+}
+function resumeFilm(){
+ if(film.on||film.over||film.back||document.hidden)return
+ if(film.finger||covered()||glide){resumeSoon();return}
+ if(!filmWanted()||filmV()>=460){endFilm();settle();return}
+ playFilm()
+}
+function playFilm(){
+ clearTimeout(film.again)
+ if(film.on)return
+ const v=filmV()
+ film.over=false;film.on=true;film.last=v<.5?-1:filmAt(v)-1;film.rate=v<13?1:.35
+ film.stall=film.clock=film.at=0;film.y=scrollY;film.push=0;film.words=clamp(+el('chapter').style.opacity||0);film.brief=v>77&&v<126
+ setPhase(v<13?'reading':v<190?'flight':'landed');filmState('on')
+ if(film.clip)film.clip.currentTime=(film.last+1.2)/60
+ else if(!film.reel)openReel(v<13?0:marks[Math.max(0,chapterAt(lineK(v))-1)])||openVideo()
+ else if(!hasPictures(film.last+1,film.last+1)&&film.reel.info&&film.reel.lo>0){closeReel();openReel(marks[Math.max(0,chapterAt(lineK(v))-1)])}
+ film.raf=requestAnimationFrame(watchFilm)
+}
+function moveTo(v){
+ window.scrollTo({top:v*max/563,left:0,behavior:'instant'});film.y=scrollY
+ if(token)cancelAnimationFrame(token)
+ draw(performance.now())
+}
+function filmFrame(k,pic=film.clip){
+ if(!film.on||!film.rolling)return
+ if(film.trip){if(film.clip)clipFrame(k,pic);return}
+ if(k<=film.last||k>=film.total)return
+ film.stall=0;showAt(k,filmPos(k),pic)
+}
+function showAt(k,v,pic){
+ film.last=k
+ if(pic)film.starved=false
+ if(!endedIntro)endLogo()
+ const phase=v<13?'reading':v<190?'flight':'landed'
+ if(tour.phase!==phase)setPhase(phase)
+ if(phase==='landed'&&film.state!=='on')filmState('on')
+ moveTo(v);if(film.on&&pic&&v<=484)paint(v,pic)
+}
+function watchFilm(t){
+ if(!film.on)return
+ if(!filmWanted()){endFilm();return}
+ // Anything larger than a nudge is the viewer scrolling.
+ if(Math.abs(scrollY-film.y)>60&&!(wheel.ours&&performance.now()-wheel.t<250)){takeOver();return}
+ const dt=film.clock?Math.min(50,t-film.clock):0,c=film.clip;film.clock=t
+ if(film.hurry>=0&&film.last>=film.hurry)film.hurry=-1
+ film.words=clamp(film.words+(film.trip?-dt/130:dt/260))
+ film.rate+=((film.hurry<0||ahead()<.6?1:film.last<DOOR?4:2.2)-film.rate)*Math.min(1,dt/160)
+ if(film.trip){
+  film.stall+=dt
+  if(film.stall>3000){pauseFilm();resumeSoon();return}
+  flyOn(dt)
+ }else if(film.last<film.total-1&&!c?.ended){
+  film.stall+=dt
+  // Leave a still, scrollable page if the picture does not arrive.
+  const have=film.reel?.have||0
+  if(have!==film.have){film.have=have;film.quiet=0}else film.quiet=(film.quiet||0)+dt
+  if(film.stall>1200&&(film.last>=0||film.quiet>1000))film.starved=true
+  if(film.stall>(film.last<0&&film.quiet>1000?3500:8000)){endFilm(film.last<0?'still':'slow');return}
+  if(film.reel)turnReel(dt)
+  else if(c){
+   if(!film.rolling&&c.readyState>=3&&!c.seeking&&ahead()>2.2){film.rolling=true;c.play().catch(()=>endFilm('blocked'))}
+   if(film.rolling)c.playbackRate=film.rate
+   if(!c.requestVideoFrameCallback&&c.readyState>=2&&!c.paused)filmFrame(Math.floor(c.currentTime*60+.01))
+  }
+ }else{
+  film.at+=dt/1000;moveTo(along(film.coda,film.at))
+  if(film.at>=film.coda.at(-1)[0]){endFilm('done');return}
+ }
+ if(film.on)film.raf=requestAnimationFrame(watchFilm)
+}
+function takeOver(){
+ if(!film.on)return
+ if(filmV()>=484){endFilm();settleSoon()}else{pauseFilm();resumeSoon()}
+}
+function startWhenVisible(){
+ if(tour.started||document.hidden)return
+ tour.started=true
+ if(scrollY||!filmWanted()){endFilm('still');return}
+ film.on=true;film.push=0;setPhase('logo');openReel()||openVideo();film.raf=requestAnimationFrame(watchFilm)
+}
+document.addEventListener('visibilitychange',()=>{
+ if(!document.hidden){tour.started?resumeSoon(500):startWhenVisible();return}
+ clearTimeout(film.again);halt();pauseFilm()
+})
+// The round button always leads on: past the headline, or on to the first agent.
+el('down').onclick=()=>{
+ const v=filmV(),group=v>=174&&v<=206
+ if(!filmWanted()){halt();scrollTo({top:max*(group?228:190)/563,behavior:rm.matches?'instant':'smooth'});return}
+ const to=group?nextStop(1):null
+ if(to!==null){flyTo(to);return}
+ playFilm();film.hurry=group?film.shots[0][0]+8:filmAt(13)
+}
+
+// Projects: one flick, one project. The page never rests between two of them.
+const pager={to:null,dir:1,timer:0,y:0}
+const wheel={t:-1e4,n:0,timer:0,last:0,peak:0,low:0,dir:0,sum:0,fired:false,at:-1e4,ours:false}
+const deckAt=()=>pager.to??(scrollY-max)/step
+const inDeck=()=>deckAt()>=-1.5
+// Where the page stands, free of pixels: -1..0 through the film, then project numbers.
+const placeOf=y=>y<=max?y/max-1:(y-max)/step
+const pixelOf=p=>p<=0?(p+1)*max:max+p*step
+const zoomed=()=>(window.visualViewport?.scale||1)>1.01
+function slide(to){
+ halt();to=Math.max(-1,Math.min(END,to));pager.to=to
+ // -1 is the last shot of the film
+ const from=placeOf(scrollY),end=to<0?445/563-1:to,start=performance.now(),ms=rm.matches?0:Math.min(950,560+260*Math.abs(pixelOf(end)-scrollY)/step)
+ function motion(t){
+  const u=ms?ramp(0,1,Math.pow(clamp((t-start)/ms),.72)):1
+  scrollTo(0,mix(pixelOf(from),pixelOf(end),u))
+  if(u<1)glide=requestAnimationFrame(motion);else{glide=0;pager.to=null;draw(t);settleSoon()}
+ }
+ glide=requestAnimationFrame(motion)
+}
+// One flick in either direction, anywhere on the page. False leaves it to the browser.
+function canWait(){return filmWanted()&&tour.started&&film.state!=='still'&&deckAt()<-.02&&!film.starved}
+function hurryOn(){
+ if(filmV()>=460){endFilm();turnPage(1);return}
+ const at=film.on&&film.hurry>=0?film.hurry:lineK(filmV()),to=Math.min(marks.length-1,chapterAt(at)+1)
+ if(!film.on){halt();playFilm()}
+ film.hurry=marks[to]
+}
+function wantBack(){
+ // At the very start there is nothing to go back to: the opening goes on.
+ if(chapterAt(lineK(filmV()))<1&&filmV()<13){if(!film.on)resumeSoon(0);return}
+ if(film.on)pauseFilm()
+ clearTimeout(film.again);film.over=false
+ const to=Math.max(0,chapterAt(lineK(filmV()))-1),r=film.reel
+ if(r?.info&&r.lo>0&&r.ends[marks[to]]<=r.lo)closeReel()
+ if(!film.reel&&!film.clip)openReel(marks[to])||openVideo()
+ const until=performance.now()+4000
+ clearInterval(film.back);film.back=setInterval(()=>{
+  const done=film.on||film.over||document.hidden||covered(),late=performance.now()>until,to=done||late?null:nextStop(-1)
+  if(!done&&!late&&to===null)return
+  clearInterval(film.back);film.back=0
+  if(to!==null)flyTo(to)
+  if(!film.on&&!film.over)resumeSoon(covered()?1500:0)
+ },50)
+}
+function canTurn(dir){
+ const at=deckAt()
+ return !film.on&&at>=-.02||nextStop(dir)!==null||canWait()||!film.on&&inDeck()
+}
+function turn(dir){
+ const at=deckAt()
+ if(!film.on&&(at>.02||at>=-.02&&dir>0)){endFilm();turnPage(dir);return}
+ const to=nextStop(dir)
+ if(to!==null){flyTo(to);return}
+ if(canWait()){dir>0?hurryOn():wantBack();return}
+ // Inside the film a flick never jumps on to the projects.
+ if(dir>0&&filmV()<460){takeOver();return}
+ endFilm();turnPage(dir)
+ // The rest of the way back needs the clip; fetch the part before this shot.
+ if(dir<0&&filmWanted()){film.over=false;if(!film.reel&&!film.clip)openReel(marks[marks.length-3])||openVideo();resumeSoon()}
+}
+function turnPage(dir){
+ const at=deckAt()
+ pager.dir=dir;slide(dir>0?Math.max(0,Math.floor(at+.01)+1):Math.ceil(at-.01)-1)
+}
+function settle(){
+ const at=(scrollY-max)/step
+ if(film.on||film.finger||glide||covered()||zoomed()||at<-1.5)return
+ if(Math.round(at)>=0&&Math.abs(at-Math.round(at))*step<3)return
+ slide(at<0?(pager.dir>0?0:-1):pager.dir>0?Math.ceil(at-.06):Math.floor(at+.06))
+}
+window.visualViewport?.addEventListener('resize',()=>{if(!film.on&&!glide)settleSoon()})
+function settleSoon(){clearTimeout(pager.timer);pager.timer=setTimeout(settle,130)}
+window.addEventListener('scroll',()=>{
+ if(scrollY!==pager.y)pager.dir=scrollY>pager.y?1:-1
+ pager.y=scrollY
+ if(film.on||glide)return
+ if(film.over&&film.state!=='still'&&Math.abs(scrollY-film.y)>2&&filmV()>.5&&filmV()<460&&filmWanted())film.over=false
+ if(!film.over)resumeSoon()
+ settleSoon()
+},{passive:true})
+window.addEventListener('wheel',e=>{
+ if(covered()||e.ctrlKey||!e.deltaY||zoomed())return
+ const d=e.deltaY*(e.deltaMode===1?32:e.deltaMode===2?innerHeight:1),size=Math.abs(d),dir=Math.sign(d),now=performance.now(),gap=now-wheel.t
+ // A new gesture: after a pause, a turn, or a push that rises after the last one had
+ // clearly died down. Speeding up within one long push is still the same push.
+ const died=now-wheel.at>350&&wheel.peak>=20&&wheel.low<wheel.peak*.3&&(gap>=40||wheel.low<=3)
+ const fresh=gap>180||dir!==wheel.dir||died&&size>wheel.low*2+8
+ // A mouse wheel turned steadily keeps turning pages.
+ const notch=now-wheel.at>700&&size>=100&&Math.abs(e.wheelDeltaY)>=120&&e.wheelDeltaY%120===0&&size>=wheel.last
+ wheel.t=now;wheel.last=size;wheel.dir=dir
+ if(fresh||notch){wheel.sum=wheel.n=wheel.peak=0;wheel.fired=wheel.ours=false}
+ wheel.n++
+ if(size>=wheel.peak)wheel.peak=wheel.low=size;else wheel.low=Math.min(wheel.low,size)
+ if(!wheel.ours&&!canTurn(dir)){
+  // No clip to fly with: scroll normally, and let the film carry on afterwards.
+  if(film.on){film.push=(gap>400?0:film.push)+size;if(film.push>=40)takeOver()}
+  else if(glide)halt()
+  return
+ }
+ e.preventDefault();wheel.ours=true;wheel.sum+=size
+ clearTimeout(wheel.timer)
+ if(wheel.fired)return
+ const go=()=>{wheel.fired=true;wheel.at=performance.now();turn(dir)}
+ if(wheel.sum>=(film.on||deckAt()<-.02?24:8))go()
+ // A slow mouse wheel sends one small step at a time; a trackpad never sends just one.
+ else if(wheel.n===1&&size>=4)wheel.timer=setTimeout(go,90)
+},{passive:false})
+let swipe=null
+window.addEventListener('touchstart',e=>{
+ film.finger=true;clearTimeout(film.again)
+ const p=e.touches[0],at=(scrollY-max)/step
+ swipe=e.touches.length===1&&!covered()&&!zoomed()?{x:p.clientX,y:p.clientY,start:scrollY,t:performance.now(),from:Math.round(deckAt()),deck:!film.on&&at>-.02,page:false,done:false,dy:0}:null
+ if(glide)halt()
+},{passive:true})
+window.addEventListener('touchmove',e=>{
+ if(!swipe||e.touches.length>1){swipe=null;return}
+ const p=e.touches[0],dy=swipe.dy=swipe.y-p.clientY
+ if(swipe.done){if(e.cancelable)e.preventDefault();return}
+ if(!swipe.deck||!swipe.page&&dy<0&&swipe.from<=0){
+  if(!canTurn(Math.sign(dy)||1)){if(film.on&&Math.abs(dy)>10)takeOver();return}
+  if(e.cancelable)e.preventDefault()
+  if(Math.abs(dy)>26){swipe.done=true;turn(Math.sign(dy))}
+  return
+ }
+ if(e.cancelable)e.preventDefault()
+ if(Math.abs(dy)>5)swipe.page=true
+ if(swipe.page)scrollTo(0,Math.max(max-step,Math.min(max+END*step,swipe.start+dy*1.1)))
+},{passive:false})
+function lift(){
+ film.finger=false
+ const s=swipe;swipe=null
+ if(s?.page){
+  const quick=Math.abs(s.dy)/(performance.now()-s.t)>.3
+  endFilm();pager.dir=Math.sign(s.dy)||1
+  slide(Math.abs(s.dy)>40||quick&&Math.abs(s.dy)>12?s.from+pager.dir:s.from)
+ }else if(!film.on&&!s?.done){if(!film.over)resumeSoon();settleSoon()}
+}
+window.addEventListener('touchend',e=>{if(!e.touches.length)lift()},{passive:true})
+window.addEventListener('touchcancel',lift,{passive:true})
+window.addEventListener('keydown',e=>{
+ if(covered()||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='Escape'){endFilm();settleSoon();return}
+ const dir={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1,' ':e.shiftKey?-1:1}[e.key]
+ if(!dir&&e.key!=='Home'&&e.key!=='End'||e.key===' '&&e.target.closest?.('button,a'))return
+ if(e.key==='Home'){e.preventDefault();el('home').click();return}
+ if(e.key==='End'){e.preventDefault();endFilm();slide(END);return}
+ if(!canTurn(dir)){if(film.on)takeOver();halt();return}
+ e.preventDefault()
+ if(!e.repeat||!glide&&!film.trip)turn(dir)
+})
+layout();source()
+startWhenVisible()
+
+
+</script></html>

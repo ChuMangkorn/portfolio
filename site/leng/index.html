@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#04090a" />
+    <title>What did the note leave out?</title>
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="fonts/yuji-syuku-page.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/sarabun-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="live" aria-hidden="true"></canvas>
+    <header><span id="what"></span><div id="tools"><button type="button" id="sound" aria-pressed="false"></button><div id="lang"><button type="button" data-l="th">ไทย</button><button type="button" data-l="en">EN</button></div><button type="button" id="leave" hidden></button></div></header>
+    <main>
+      <div id="say">
+        <div aria-live="polite"><h1 tabindex="-1"></h1><p id="line"></p></div>
+        <div id="go"><button type="button" id="main"></button></div>
+        <button type="button" id="folds" class="quiet" hidden></button>
+        <button type="button" id="rest" class="quiet" hidden></button>
+      </div>
+      <section id="letter" aria-labelledby="from"><div class="paper"><ol></ol></div><h2 id="from"></h2></section>
+      <section id="note" aria-labelledby="to"><div class="paper"><div class="text" id="own" contenteditable="false" role="textbox" aria-multiline="true" aria-labelledby="to" spellcheck="false"></div></div><h2 id="to"></h2></section>
+    </main>
+    <aside id="after"><table hidden></table><p id="story" hidden></p><p id="foot"></p></aside>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

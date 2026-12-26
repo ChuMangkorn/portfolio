@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Press Order twice, pay once</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preload" as="image" href="pictures/s0.webp" />
+  </head>
+  <body>
+    <div id="pic" aria-hidden="true"><canvas id="live"></canvas></div>
+    <div id="top">
+      <div class="seg" id="round"><button data-r="1"></button><button data-r="2"></button></div>
+      <div class="seg" id="shop"><button data-g="0"></button><button data-g="1"></button></div>
+      <div id="tools">
+        <div class="seg" id="hearing">
+          <button id="sound">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 9.5v5h3.5L12 19V5L7.5 9.5zM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            ><span></span>
+          </button>
+        </div>
+        <div class="seg" id="lang"><button data-l="th">ไทย</button><button data-l="en">EN</button></div>
+        <button id="leave">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="rail"></div>
+    <div id="slips"></div>
+    <div id="bill"><span></span><strong></strong><span id="more"></span></div>
+    <main id="ph">
+      <div aria-live="polite">
+        <h1 tabindex="-1"></h1>
+        <p id="tx"></p>
+      </div>
+      <div id="go"></div>
+      <p id="st" role="status"></p>
+      <details>
+        <summary></summary>
+        <div id="log">
+          <ol></ol>
+          <button type="button" id="copy"></button>
+        </div>
+      </details>
+      <p id="note"></p>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

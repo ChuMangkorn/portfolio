@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-gz="1" data-bytes="16543875">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mangkorn, the night truck</title>
+<meta name="description" content="Drive a dragon truck down a wet mountain road at dusk, in the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23b3121a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ffb13d' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#16121a">
+<script>if(parent!==window)document.documentElement.classList.add("in")</script>
+<style>
+@font-face{font-family:Sarabun;src:url(Sarabun.ttf);font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#16121a;overflow:hidden;overscroll-behavior:none}
+body{font:500 16px/1.45 Sarabun,system-ui,sans-serif;color:#fff3e2;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#v,#poster,#clip{position:fixed;inset:0;width:100%;height:100%;display:block}
+#v{touch-action:none;outline:none}
+#ring{position:fixed;inset:5px;border:3px solid #ffb13d;border-radius:8px;pointer-events:none;display:none}#ring.on{display:block}
+#poster,#clip{object-fit:cover;transition:opacity .28s ease}
+#clip{display:none}
+.live #poster{opacity:0;pointer-events:none}
+#bar{position:fixed;left:0;bottom:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:#ffb13d;transition:transform .25s linear,opacity .8s}
+.live #bar{opacity:0}
+#hint{position:fixed;left:max(24px,env(safe-area-inset-left));right:140px;bottom:max(26px,env(safe-area-inset-bottom));margin:0;max-width:32em;text-wrap:balance;text-shadow:0 1px 2px #000c,0 0 18px #000a;opacity:0;transition:opacity .9s}
+.live #hint.on{opacity:1}
+.still #hint{opacity:1;right:24px;max-width:36em}
+.still.calm #hint{bottom:max(84px,env(safe-area-inset-bottom))}
+.in:not(.still),.in:not(.still) body{background:none}
+#load{position:fixed;left:max(24px,env(safe-area-inset-left));bottom:max(26px,env(safe-area-inset-bottom));margin:0;text-shadow:0 1px 2px #000c,0 0 18px #000a;font-variant-numeric:tabular-nums;transition:opacity .5s}
+.live #load,.still #load{opacity:0}
+#snd{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:none;align-items:center;gap:9px;height:44px;padding:0 14px 0 12px;border:0;border-radius:22px;background:#16121a80;color:#fff3e2;font:inherit;cursor:pointer;transition:background .2s}
+.live #snd{display:flex}
+#snd:hover{background:#16121acc}
+#snd:focus-visible{outline:2px solid #ffb13d;outline-offset:3px}
+#snd svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#snd .w{display:none}#snd.on .w{display:inline}#snd.on .x{display:none}
+@media (max-width:600px){body{font-size:15px}#hint{right:158px}}
+@media (prefers-reduced-motion:reduce){#poster,#hint{transition-duration:.01s}}
+</style>
+</head>
+<body>
+<canvas id="v" tabindex="0" role="img" aria-label="A red Thai truck covered in neon dragons drives along a wet mountain road at dusk. Arrow keys steer and change speed."></canvas>
+<div id="ring"></div>
+<picture><source media="(max-aspect-ratio:4/5)" srcset="poster-tall.jpg"><img id="poster" src="poster.jpg" alt="" fetchpriority="high"></picture>
+<video id="clip" muted loop playsinline preload="none" aria-label="A red Thai truck covered in neon dragons drives along a wet mountain road at dusk."></video>
+<div id="bar" role="progressbar" aria-label="Loading the road" aria-valuemin="0" aria-valuemax="100"></div>
+<p id="hint"></p>
+<button id="snd" type="button" aria-pressed="false" aria-label="Sound" title="M key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.4L12 18.5v-13L7.4 9.5z"/><path class="w" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="x" d="M16 9.7l4.6 4.6M20.6 9.7L16 14.3"/></svg><span>Sound off</span></button>
+<p id="load" aria-hidden="true">Loading the road</p>
+<script type="module" src="app.js"></script>
+</body>
+</html>
