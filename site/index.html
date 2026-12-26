@@ -8,10 +8,11 @@
 body,h1,h2,h3,p,figure{margin:0}button,a{padding:0;display:inline-flex;align-items:center;justify-content:center;gap:.38em;font:inherit;letter-spacing:-.025em;background:none;border:0;color:inherit;text-decoration:none;cursor:pointer;min-height:44px;touch-action:manipulation}
 button,a{font-size:clamp(15px,1.15vw,23px);font-weight:550}
 button:focus-visible,a:focus-visible{outline:3px solid #f09544;outline-offset:5px}
+.ne{width:.78em;height:.78em;fill:none;stroke:currentColor;stroke-width:1.05;display:inline-block;vertical-align:-.03em}
 [hidden]{display:none!important}
 main{height:calc(100svh + 3155svh)}
-section{position:sticky;top:0;isolation:isolate;height:100svh;overflow:hidden;background:#05080e;color:white}
-section.day{color:var(--ink);background:#eef0f2}
+section{position:sticky;top:0;isolation:isolate;height:100svh;overflow:hidden;color:white}
+body{background:#05080e}html:has(section.day),body:has(section.day){background-color:#eef0f2}section.day{color:var(--ink);background:none}
 canvas,#studio,#studio div,#shade,#spark,#veil,#works{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #studio,#spark,#veil{opacity:0}
 #studio{background:#04070c;overflow:hidden}
@@ -240,7 +241,7 @@ canvas#movie{animation:logo .9s ease-out both}
 <div id="veil"></div>
 <header>
 <button id="home" aria-label="Mangkorn, back to start"><svg viewBox="0 0 33 26" aria-hidden="true"><path fill="currentColor" d="M0 26V0h6.4L16 13v9L6.3 9v17zm17-13L26.6 0H33v26h-6.3V9L17 22z"/></svg>Mangkorn</button>
-<nav aria-label="Main"><button id="work">Work</button><button id="about">About</button><a id="cv" href="assets/mangkorn-chulaprungrueang-cv.pdf" download aria-label="Download CV, PDF">CV</a><a href="mailto:chu.mangkorn@gmail.com">Contact <span>↗</span></a></nav>
+<nav aria-label="Main"><button id="work">Work</button><button id="about">About</button><a id="cv" href="assets/mangkorn-chulaprungrueang-cv.pdf" download aria-label="Download CV, PDF">CV</a><a href="mailto:chu.mangkorn@gmail.com">Contact <span><svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></span></a></nav>
 </header>
 <div id="intro"><p class="kicker">Software Engineer<span></span>Bangkok</p><h1><span>I design how</span><span>AI teams work.</span></h1><p class="lead">I built a team of four AI agents to help me turn client requests into tested software.</p></div>
 <button id="down"><i>↓</i> Scroll to explore</button>
@@ -248,7 +249,7 @@ canvas#movie{animation:logo .9s ease-out both}
 <div id="titlecard"><em>01 — 14</em><strong>Selected work</strong></div>
 <div id="works"></div>
 <div id="rail" hidden><button id="browse"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M0 1h6v6H0zm9 0h6v6H9zM0 10h6v6H0zm9 0h6v6H9z"/></svg>All work</button><button id="next"></button></div>
-<div id="endNav" hidden><span class="links"><a href="https://linkedin.com/in/chulaprungrueang-mangkorn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/ChuMangkorn" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span><button id="return">Back to start ↑</button></div>
+<div id="endNav" hidden><span class="links"><a href="https://linkedin.com/in/chulaprungrueang-mangkorn" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></a><a href="https://github.com/ChuMangkorn" target="_blank" rel="noopener noreferrer">GitHub <svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></a></span><button id="return">Back to start ↑</button></div>
 <div id="progress" aria-hidden="true"></div>
 <p id="error" hidden>Animation unavailable. <button id="access">Explore the projects ↓</button></p>
 </section></main>
@@ -459,7 +460,7 @@ function veil(v){
  const a=VEIL[n-1],b=VEIL[n],u=clamp((v-a[0])/(b[0]-a[0]))
  return '#'+[1,2,3].map(j=>Math.round(mix(a[j],b[j],u)).toString(16).padStart(2,'0')).join('')
 }
-function paint(i,src){
+function paint(i,src,part=1){
  const sw0=src.displayWidth||src.videoWidth||src.naturalWidth,sh0=src.displayHeight||src.videoHeight||src.naturalHeight
  let w=canvas.width,h=canvas.height,mob=h>w*1.02
  let move=opening?0:ramp(11,42,Math.min(i,flow)),deep=ramp(42,105,i)*(1-ramp(162,179,i))
@@ -472,6 +473,7 @@ function paint(i,src){
  y=mix(y,h*(mob?.35:.409)-height/2,wide)
  let c=i<66?'#eef0f2':i>168&&i<183?veil(i):'#060c15'
  if(x>0||y>0||x+width<w||y+height<h){ctx.fillStyle=c;ctx.fillRect(0,0,w,h)}
+ x+=width*(1-part)/2;width*=part
  let right=x+width,bot=y+height
  const strips=[[x,width,0,sw0]]
  if(x>0)strips.unshift([0,x+1,0,1])
@@ -747,7 +749,7 @@ function renderModels(shots,detail=false){
   glass.hidden=true;return
  }
  glass.hidden=false
- const ratio=Math.min(Math.max(devicePixelRatio,1.25),portrait?2.1:1.65,2560/width,2304/height)
+ const ratio=Math.min(Math.max(devicePixelRatio,1.25),portrait?3:1.65,2560/width,2304/height)
  const w=Math.round(width*ratio),h=Math.round(height*ratio)
  if(glass.width!==w||glass.height!==h){glass.width=w;glass.height=h;gl.viewport(0,0,w,h)}
  gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
@@ -834,7 +836,7 @@ const panels=Array.from({length:N+2},(_,i)=>{
  row.style.setProperty('--accent',tone)
  row.setAttribute('inert','');row.hidden=true
  row.innerHTML='<p class="kicker">'+(i<N?num(i)+' / '+N+'<span></span>':'')+label+'</p><h2>'+title+'</h2><p class="copy">'+copy+'</p>'+
- (i===END?'<a href="mailto:chu.mangkorn@gmail.com">chu.mangkorn@gmail.com ↗</a>':RIDES.includes(i)?'<div class="pair"><button class="detail go" data-go="'+i+'">'+rides[i].go+' <span>→</span></button><button class="plain" id="case'+i+'">How it was made</button></div>':'<button class="detail" id="case'+i+'">'+(i===ABOUT?'View experience <span>↗</span>':'Read case study <span>↗</span>')+'</button>')
+ (i===END?'<a href="mailto:chu.mangkorn@gmail.com">chu.mangkorn@gmail.com <svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></a>':RIDES.includes(i)?'<div class="pair"><button class="detail go" data-go="'+i+'">'+rides[i].go+' <span>→</span></button><button class="plain" id="case'+i+'">How it was made</button></div>':'<button class="detail" id="case'+i+'">'+(i===ABOUT?'View experience <span><svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></span>':'Read case study <span><svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></span>')+'</button>')
  if(RIDES.includes(i)){row.querySelector('.go').onclick=()=>drive(i);row.querySelector('.plain').onclick=()=>readCase(i)}
  else if(i<END)row.lastElementChild.onclick=()=>i===ABOUT?experience():readCase(i)
  gallery.append(row);return row
@@ -870,7 +872,7 @@ function openDialog(body){
  dialog.scrollTop=0;el('close').focus({preventScroll:true})
 }
 function index(){
- openDialog('<h2 id="dialogTitle">Selected work</h2>'+deck.map(([id,n,g],i)=>'<button class="indexRow"><span>'+num(i)+'</span><b>'+n+'</b><span class="kind">'+g+'</span>↗</button>').join(''))
+ openDialog('<h2 id="dialogTitle">Selected work</h2>'+deck.map(([id,n,g],i)=>'<button class="indexRow"><span>'+num(i)+'</span><b>'+n+'</b><span class="kind">'+g+'</span><svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></button>').join(''))
  Array.from(article.querySelectorAll('button')).forEach((b,i)=>b.onclick=()=>{closeDialog();goTo(i)})
 }
 function experience(){
@@ -898,7 +900,7 @@ function experience(){
  '<h3 class="part">Skills</h3>'+list([['Front end','React, Next.js, Vue, Tailwind CSS, Liquid'],['Back end','Node.js, Express, NestJS, PHP, Python, PostgreSQL, MongoDB'],['E-commerce and CMS','Shopify, WordPress, EC-CUBE'],['Servers','Apache, php-fpm, Docker, SSH, cron'],['Testing','Jest, Playwright'],['AI tooling','Claude Code, MCP, Agent workflows'],['Tracking','GTM, GA4'],['Apps','Swift, SwiftUI']])+
  '<h3 class="part">Languages</h3>'+list([['Japanese','JLPT N3. I take client requests in Japanese chat every day and join a daily morning meeting in Japanese.'],['English','Working level. I write documentation, specs and code reviews in English.'],['Thai','Native.']])+
  '<h3 class="part">Education</h3>'+list([['2024 to 2025','Vocational college (senmon gakko), Japan'],['2022 to 2024','Japanese language school, Japan'],['2015 to 2020','B.B.A. in Computer Information Systems, Faculty of Business Administration and Liberal Arts, Rajamangala University of Technology Lanna']])+
- '<p class="take"><a class="detail" href="assets/mangkorn-chulaprungrueang-cv.pdf" download>Download CV <span>↓</span></a><a href="https://linkedin.com/in/chulaprungrueang-mangkorn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></p>')
+ '<p class="take"><a class="detail" href="assets/mangkorn-chulaprungrueang-cv.pdf" download>Download CV <span>↓</span></a><a href="https://linkedin.com/in/chulaprungrueang-mangkorn" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="ne" viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 10.4 10.2 1.8M3.9 1.8h6.3v6.3"/></svg></a></p>')
 }
 function readCase(i){
  const [id,n,g]=deck[i],c=cases[id]
@@ -1087,6 +1089,7 @@ function layout(){
   pauseFilm();resumeSoon(500)
  }
  tour.stageWidth=stage.clientWidth;tour.stageHeight=stage.clientHeight
+ if((tour.choice==='phone')!==(reelFor()==='phone')){tour.choice=reelFor();closeReel();if(film.clip){film.clip.pause();film.clip.removeAttribute('src');film.clip.load();film.clip=null}}
  if(!still.src.endsWith(poster()))still.src=poster()
  if(hiRes()!==high){halt();source()}
  const old=max,oldStep=step,y=scrollY
@@ -1116,7 +1119,10 @@ window.addEventListener('scroll',()=>{
 // One visit, one opening. The actual scroll position is the source of truth
 // for the rest of the page, including when the viewer takes over halfway.
 let opening=false,endedIntro=false,carry=0,anchor=0
-const tour={phase:'waiting',started:false,holdY:-1,heroHold:false,choice:innerWidth<=740?'small':high?'large':'wide'}
+let slowLine=false
+const tour={phase:'waiting',started:false,holdY:-1,heroHold:false,choice:reelFor()}
+function reelFor(){return innerWidth>740?high?'large':'wide':navigator.connection?.saveData||/2g|3g/.test(navigator.connection?.effectiveType)||slowLine?'small':innerHeight>innerWidth*1.4?'phone':'wide'}
+const PART=[[1,20],[0.78,1],[0.64,1],[0.54,1],[0.46,1],[0.42,5],[0.64,1],[1,18],[0.64,45],[0.78,9],[0.64,10]].flatMap(([w,n])=>Array(n).fill(w)),partOf=k=>tour.choice==='phone'?PART[k/12|0]:1
 // One clip from the logo to the first project. It only supplies the picture: the
 // page sits at the real scroll position. It plays by itself. One flick runs it on
 // to the next chapter or back to the one before, and it plays on from there. A
@@ -1204,6 +1210,12 @@ function openReel(fromK=0){
    if(done)break
    if(r.have+value.length>info.size)throw Error('size')
    r.bytes.set(value,r.have);r.have+=value.length
+   if(tour.choice==='phone'&&r.have-r.lo>25e4){
+    r.from??=[performance.now(),r.have]
+    const ms=performance.now()-r.from[0],got=r.have-r.from[1]
+    if(!r.quick&&ms>500&&got<ms*1000){slowLine=true;tour.choice='small';closeReel();if(film.on)openReel(Math.max(0,film.last));return}
+    if(got>5e5)r.quick=true
+   }
   }
   if(r.have!==info.size)throw Error('size')
  }).catch(r.bad)
@@ -1507,7 +1519,7 @@ function showAt(k,v,pic){
  const phase=v<13?'reading':v<190?'flight':'landed'
  if(tour.phase!==phase)setPhase(phase)
  if(phase==='landed'&&film.state!=='on')filmState('on')
- moveTo(v);if(film.on&&pic&&v<=484)paint(v,pic)
+ moveTo(v);if(film.on&&pic&&v<=484)paint(v,pic,partOf(k))
 }
 function watchFilm(t){
  if(!film.on)return

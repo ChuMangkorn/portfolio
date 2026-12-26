@@ -1,63 +1,52 @@
 # Mangkorn Chulaprungrueang: portfolio
 
-A single-page portfolio for a software engineer in Bangkok who takes a Japanese client brief to a shipped product alone, with an AI agent workflow.
+[![I design how AI teams work](site/share.jpg)](https://portfolio-omega-livid-27.vercel.app/)
 
-This repository is also the evidence for that claim. It was rebuilt from scratch in one day, in small commits you can read, with [Claude Code](https://claude.com/claude-code). A pre-commit hook runs the fast checks, and a separate reviewing agent judged the rendered page ten times.
+**Open it: https://portfolio-omega-livid-27.vercel.app/**
 
-## How it was built
+I am a software engineer in Bangkok. I built a team of four AI agents to help me turn client requests into tested software. This repository is the website that shows that work.
 
-| Who | What |
+## Try these first
+
+- **[Night truck](https://portfolio-omega-livid-27.vercel.app/drive/)**: drive a dragon truck down a wet mountain road at dusk. It runs on a WebGPU renderer made for this one scene, with no game engine. Browsers without WebGPU get a film of the same road.
+- **[Order twice, pay once](https://portfolio-omega-livid-27.vercel.app/shop/)**: slow internet, you press Order again. Do you pay twice? Try the shop with and without protection.
+- **[What did the note leave out?](https://portfolio-omega-livid-27.vercel.app/leng/)**: an AI checker compares a note to the team with the client's letter. One of its two examples is there because the checker gets it wrong.
+
+The other eleven works are case studies. Clients are never named, and [this note](docs/adr/0001-anonymized-case-studies.md) says why.
+
+## How it was made
+
+I decide what a piece is for, what stays out and what goes online. AI agents write the code. A separate AI agent reviews the result and can send it back.
+
+It does send things back. It stopped the last draft before the site first went online: a Close button did not work in the engine Safari uses, and two pages spoke as if a server was running when it was not. Both were fixed and checked again.
+
+## How it works
+
+- Plain HTML, CSS and JavaScript. No framework and no build step. The Blender scenes, the two servers and their tests are not in this repository.
+- The opening is a film rendered in Blender. The page decodes it picture by picture with WebCodecs and ties it to the scroll. Where that is not possible, it uses an ordinary video.
+- The shop and the lanterns are drawn with WebGL 2.
+- The shop and the note checker were built with a server each. Those servers are not online yet, so here the shop runs in your browser and the checker plays back recorded answers. The pages say so.
+- The first page downloads about 14 MB on a phone and 19 to 31 MB on a computer. On a slow line a phone gets a smaller film.
+
+Tested in Chrome and in WebKit, the engine Safari uses, at desktop and phone sizes. Not tested yet: Firefox and screen readers.
+
+## What is where
+
+| Path | What |
 |---|---|
-| Me | Decide who the page is for, what stays anonymous ([ADR-0001](docs/adr/0001-anonymized-case-studies.md)), what to cut, and what looks wrong. |
-| The builder agent | Writes the code and the checks, and fixes what the reviewer finds. |
-| A reviewer agent | A separate agent with a fresh context each round. It renders the page at desktop, tablet and phone sizes and scores it. |
-
-Reviewer score by round, out of 10:
-
-| Round | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Score | 5.0 | 6.0 | 6.5 | 6.7 | 6.8 | 7.0 | 7.2 | 7.5 | 8.0 | 8.3 |
-
-These scores are an AI reviewer's judgement. They are shown to document the loop, not as a certificate. I stopped when the remaining points needed material only I can supply: a new photo, public repositories for my personal projects, and an availability date.
-
-## What "done" means here
-
-`npm run check:fast` runs anywhere:
-
-- type check and lint
-- content tests: no client names, no placeholder text, no inflated language level, no dashes, and every number drawn on the page (the strip, the MeetRec bars) matches the case text it comes from; the quoted reviewer words are pinned by hash, so an edit has to be deliberate
-- a motion rule: nothing on the page loops (WCAG 2.2.2)
-
-`npm run check` is the full local pipeline and needs the design-check plugin I use with Claude Code. It adds a production build, share-card and metadata checks (preview image, icons, JSON-LD, robots, sitemap, 404), contrast, target size, overflow and reduced-motion checks on a rendered snapshot, axe-core, and writes receipts that a hook reads before the agent may call work finished. These run against the build: the hero run must end within 4.5 seconds, no animation may play longer than 5, and nothing may start by itself under reduced motion; every Japanese character on the page must be in the cut-down font, and every character set in the display face in its own subset; the visible text of every labelled control must be part of its accessible name (the rule Lighthouse calls label-content-name-mismatch); when the reader raises the browser's default text size to 150% or 200% (six widths from a 320 px phone up, and at 200% every width from 320 to 420 px) the page must not scroll sideways and no text may be cut off sideways inside a box that clips it; and a wide capture that scrolls sideways on a phone is a named, focusable region only while it scrolls.
-
-Measured on the finished build:
-
-- Lighthouse, mobile and desktop: 100 accessibility, 100 best practices, 100 SEO
-- axe-core: 0 WCAG 2.2 A/AA violations
-- about 400 KB per page load (the project images are the heaviest part, about 35 KB each on a desktop), of which 81 KB is fonts (the Japanese font and the display font are each cut down to the glyphs the page uses); largest paint under 100 ms and layout shift under 0.002 on a local run with no network delay
-- the hero run, a scripted opening that replays how the page was built, ends at 4.0 seconds, then everything rests
-
-## Decisions worth reading
-
-- [`docs/adr/0001-anonymized-case-studies.md`](docs/adr/0001-anonymized-case-studies.md): why no client is ever named
-- [`docs/adr/0002-impact-from-one-run-not-loops.md`](docs/adr/0002-impact-from-one-run-not-loops.md): why the first screen gets one scripted run instead of loops, WebGL or a scroll library
-- [`docs/research/portfolio-evidence.md`](docs/research/portfolio-evidence.md): what first-party sources say about how a hiring reader reads a page, what AI employers ask candidates for, and which browser features are safe to rely on (each claim cited, with what could not be verified)
-- [`CODING_STANDARDS.md`](CODING_STANDARDS.md): the judgement calls a check cannot make
-- [`GLOSSARY.md`](GLOSSARY.md): the vocabulary the content uses
-- [`AGENTS.md`](AGENTS.md): what the agent reads before it touches the code
+| `site/` | Everything that is online |
+| `vercel.json` | Tells the host to serve `site/` as it is |
+| `docs/adr/` | Decisions. The first one still holds, the second belongs to the earlier site |
+| everything else | The earlier site, built with Next.js. Kept for its history, not online |
 
 ## Run it
 
 ```bash
-npm install
-npm run dev        # http://localhost:3000
-npm test           # content tests
-npm run check:fast
+python3 -m http.server 8000 --directory site
 ```
 
-Stack: Next.js 16, React 19, Tailwind CSS 4. Entrance animation is plain CSS plus a small observer, with no animation library, and the page is fully visible without JavaScript.
+Then open http://localhost:8000
 
-## Notes
+## Credits
 
-- Client names do not appear anywhere in this repository.
-- The code is published so it can be read and reviewed. The text and images are not licensed for reuse.
+The sound recordings are CC0, from freesound.org: [shop](site/shop/SOUNDS.md), [lanterns](site/leng/sounds/CREDITS.txt). Truck: engine by [beroland1](https://freesound.org/s/167428/), reversing beeper by [Disasteradio](https://freesound.org/s/197166/), air brake by [Filmscore](https://freesound.org/s/823069/).
